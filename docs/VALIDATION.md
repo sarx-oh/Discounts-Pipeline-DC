@@ -4,7 +4,7 @@
 
 The source release includes synthetic tests for data contracts, event ordering, scoring, query extraction and layer assembly, model serialization, workflow state transitions, concurrency and HTTP boundaries. Run Python and JavaScript tests from the README. Build the self-contained pipeline and application packages from the extracted archive, not only from a working checkout. Verify SHA256 before changing files. Changes invalidate the original manifest by design.
 
-The recorded development suite passed 133 Python and 8 JavaScript tests. Packaging checks separately record the result for the delivered archive. Tests do not use real receipts as fixtures or generate business decisions.
+The recorded development suite passed 138 Python and 9 JavaScript tests. Packaging checks separately record the result for the delivered archive. Tests do not use real receipts as fixtures or generate business decisions.
 
 ## Evidence map
 
@@ -17,6 +17,7 @@ The recorded development suite passed 133 Python and 8 JavaScript tests. Packagi
 | workflow_validation.json | Isolated remote QA transitions, conflict detection, retries and history |
 | http_workflow_validation.json | HTTP-handler integration with real SQL and injected test identity; not an SSO test |
 | app_live_validation.json | Authenticated deployed HTTPS reads, receipts, pagination and invalid-origin rejection |
+| investigations_acceptance.json | Recorded group counts, reconciliation and authenticated group/drilldown acceptance; aggregate-only summary |
 | decimal_validation.json | Full-source exactness checks for the decimal conversions used in incremental aggregates |
 | compact_v2_validation.json | Compressed model bundle and prediction equivalence |
 

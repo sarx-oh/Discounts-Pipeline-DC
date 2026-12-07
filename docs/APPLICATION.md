@@ -2,7 +2,9 @@
 
 ## User experience
 
-Overview shows total tickets, flagged candidates, estimated excess and time/location trends. Review queue provides server-side filters, search and 25-record pages. Opening a ticket shows its receipt, reasons, model evidence and case history. Charts summarize the full query population, not just the visible page.
+Overview shows estimated excess, an interactive amount/detected-ticket timeline and a compact location comparison. A contextual action opens the highest-estimated-excess location's groups. Review queue has a persistent Groups / All tickets selector. Period and location filters persist between modes; Groups adds signal and status filters, while All tickets adds search and status. Group drilldown stays within the same workspace. Opening a ticket shows its receipt, reasons, model evidence and case history. Charts summarize the full query population, not just the visible page.
+
+Groups combine location and exclusive signal category within the selected period. They prioritize unresolved cases and estimated excess. Opening a group does not approve or close its tickets. All tickets also retains tracked cases whose current evidence is no longer flagged. See [investigation definitions](INVESTIGATIONS.md).
 
 The interface has three case states:
 
@@ -16,7 +18,7 @@ Each action includes a note, authenticated actor, timestamp and evidence/publica
 
 ## Backend and storage
 
-`deploy/databricks_app/app.py` serves the frontend and API using Flask/Gunicorn. `src/review_app/real_store.py` reads the published pipeline through a SQL warehouse. It uses SQL aggregates and pagination instead of loading the full source into browser memory. Receipt details are fetched only when opening a case.
+`deploy/databricks_app/app.py` serves the frontend and API using Flask/Gunicorn. `src/review_app/real_store.py` reads the published pipeline through a SQL warehouse. It uses SQL aggregates and pagination instead of loading the full source into browser memory. Receipt details are fetched only when opening a case. Aggregate caches are keyed by publication, period/location filters and workflow version; publication consistency guards still apply.
 
 The real workflow table uses one row per ticket with an append-only logical event history and a monotonic version. Serializable conditional writes detect concurrent changes; clients must reload after a conflict. UUIDs and fingerprints make retries idempotent. The history limit is 2 MB per ticket, not across the whole queue. The local demo uses SQLite and is separate from the remote history.
 

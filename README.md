@@ -1,4 +1,4 @@
-# Applebee's Discount Review Hub
+# CheckMate by DataChicks
 
 A decision-support application for prioritizing restaurant tickets with discounts that warrant review. The intended user is a discount-review analyst with limited time. The product combines policy-rule candidates with a comparison between the recorded discount and an estimated discount for a similar ticket, then presents a review queue with evidence and persistent case history.
 
@@ -10,7 +10,7 @@ A candidate is a request for review, not a confirmed policy violation or fraud f
 2. Validates and prepares ticket headers, sold items, payments, taxes, discounts and voids.
 3. Estimates discount occurrence with histogram gradient boosting and positive discount magnitude with Random Forest.
 4. Combines the statistical signal with policy rules without duplicating a ticket in the queue.
-5. Serves aggregate charts, filtered pages of candidates, receipts and case history through Databricks Apps.
+5. Highlights locations and recurring signals, groups candidates for investigation, and serves receipts and persistent case history through Databricks Apps.
 
 ## Verified scope
 
@@ -19,6 +19,8 @@ The historical source contains 2,142,846 tickets from April 28 to August 20, 202
 In the recorded retrospective evaluation, magnitude MAE decreased from 13.80 to 12.78 percentage points and RMSE from 17.60 to 16.97. Occurrence log loss decreased from 0.29960 to 0.27899. See [model evaluation](docs/MODELS.md) for the selection procedure and limitations.
 
 The real incremental replay added one event and one score for one unchanged-content revision. A run with no new inputs preserved counts and selected NO_OP for 20 materialized views. The HTTPS application API and isolated workflow integration passed acceptance checks. There is no live POS connector, continuous schedule, multi-user load benchmark or business-labelled fraud evaluation.
+
+The current app organizes 10,603 detected tickets into 354 location/signal groups. Overview compares estimated excess, detected-ticket share and weekly recurrence; selecting a location opens its groups. Grouping prioritizes navigation and does not automatically resolve cases. See [investigation groups](docs/INVESTIGATIONS.md).
 
 ## Documentation
 
@@ -29,6 +31,7 @@ The real incremental replay added one event and one score for one unchanged-cont
 - [Pipeline operation and recovery](docs/OPERATIONS.md)
 - [Application setup and review workflow](docs/APPLICATION.md)
 - [Validation and reproducibility](docs/VALIDATION.md)
+- [Investigation groups and location insights](docs/INVESTIGATIONS.md)
 
 ## Repository structure
 
@@ -43,7 +46,7 @@ src/
     gold/                      Gold notebook and named SQL transformations
   declarative/                 Local compatibility entry point
   scoring/                     Feature calculation and portable inference
-  review_app/                  API, publication checks and case history
+  review_app/                  API, investigation groups, publication checks and case history
 ui/review-hub/                  Frontend and synthetic local demo
 deploy/databricks_app/         Databricks Apps entry point
 models/                        Versioned selected and baseline inference artifacts
@@ -68,7 +71,8 @@ python3 -m venv .venv
 .venv/bin/python tools/restore_release_models.py
 .venv/bin/python tools/verify_pipeline_equivalence.py
 .venv/bin/python -m unittest discover -s tests
-node --test ui/review-hub/tests/domain.test.mjs
+npm --prefix ui/review-hub ci
+npm --prefix ui/review-hub test
 .venv/bin/python tools/serve_review_hub.py --port 4173
 ```
 

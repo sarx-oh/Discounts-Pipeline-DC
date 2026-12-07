@@ -2,11 +2,11 @@
 
 ## Local environment
 
-Start from the repository root, the directory containing README.md. Create a Python 3.13 virtual environment and install `requirements-analysis.txt` and `deploy/databricks_app/requirements.txt`. Scientific dependencies are pinned to the recorded analysis environment. The model inference implementation itself uses the standard library; full tests also exercise scientific estimators and the Flask backend.
+Start from the repository root, the directory containing README.md. Create a Python 3.13 virtual environment and install `requirements-analysis.txt` and `deploy/databricks_app/requirements.txt`. Node.js 22 or later is required for the DOM test dependency. Scientific dependencies are pinned to the recorded analysis environment. The model inference implementation itself uses the standard library; full tests also exercise scientific estimators and the Flask backend.
 
 Run `python tools/verify_final_release.py` before changing files. It checks the packaged manifest, model fingerprints, source syntax and excluded artifact patterns. Run `python tools/restore_release_models.py` to copy the selected and baseline JSON artifacts from `models/` into ignored `runtime/` paths. It refuses to overwrite a different model.
 
-Run `python -m unittest discover -s tests` and `node --test ui/review-hub/tests/domain.test.mjs`. Start the local synthetic application with `python tools/serve_review_hub.py --port 4173`. The demo stores history in `runtime/ui_demo/workflow.sqlite`; it does not write production decisions. Stop the terminal process to stop the server.
+Run `python -m unittest discover -s tests` and `npm --prefix ui/review-hub ci` followed by `npm --prefix ui/review-hub test`. Start the local synthetic application with `python tools/serve_review_hub.py --port 4173`. The demo stores history in `runtime/ui_demo/workflow.sqlite`; it does not write production decisions. Stop the terminal process to stop the server.
 
 ## Build deployment artifacts locally
 

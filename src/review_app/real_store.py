@@ -7,6 +7,7 @@ from datetime import date
 from review_app.databricks_store import Store,Unavailable,project
 from review_app.web import dataset
 from review_app.workflow import record_action
+from review_app.insights import build_insights
 
 
 def filters(params,days):
@@ -18,6 +19,12 @@ def filters(params,days):
  if params.get('period')=='last3' and days:
   where.append('business_date >= :last3');values['last3']=days[max(0,len(days)-3)]
  if params.get('location','all')!='all':where.append('location=:location');values['location']=str(params['location'])
+ if params.get('week'):
+  values['week']=date.fromisoformat(params['week']).isoformat()
+  where.append("cast(date_trunc('week',cast(business_date as date)) as date)=cast(:week as date)")
+ if params.get('classification'):
+  if params['classification'] not in ('POLICY_ONLY','STATISTICAL_ONLY','OVERLAP'):raise ValueError('Invalid signal group')
+  values['classification']=params['classification'];where.append('classification=:classification')
  return (' AND '.join(where) or 'true'),values
 
 
@@ -50,7 +57,7 @@ class RealStore(Store):
  CASE WHEN w.status IN ('FOLLOW_UP','AWAITING_INFO','ESCALATED') THEN w.due END AS due
  FROM {pub['table']} t LEFT JOIN {self.table} VERSION AS OF {int(version)} w ON t.ticket_key=w.ticket_key AND w.version>0)"""
  def data(self,params=None):
-  params=dict(params or {});pub=self.publication();version=int(self.sql.run(f'DESCRIBE HISTORY {self.table} LIMIT 1')[0]['version']);base,values=filters({k:v for k,v in params.items() if k!='day'},pub['days'])
+  params=dict(params or {});pub=self.publication();version=int(self.sql.run(f'DESCRIBE HISTORY {self.table} LIMIT 1')[0]['version']);base,values=filters({k:v for k,v in params.items() if k not in ('day','week','classification')},pub['days'])
   aggregate="count(*) total,sum(cast(flagged as BIGINT)) flagged,count(excess) scorable,coalesce(sum(round(excess,2)),0) excess"
   def normalized(r):
    out={k:(int(r[k] or 0) if k in ('total','flagged','scorable') else float(r[k] or 0) if k=='excess' else r[k]) for k in r};out['rate']=out['flagged']/out['total'] if out['total'] else 0.;return out
@@ -77,11 +84,26 @@ class RealStore(Store):
  CASE WHEN classification IN ('POLICY_ONLY','OVERLAP') THEN 0 ELSE 1 END,coalesce(excess,0) DESC,ticket_key LIMIT 25 OFFSET {page*25}''',**query_values)
   open_values=values
   summary['pending']=int(self.sql.run(cte+f" SELECT count(*) n FROM q WHERE {base} AND (flagged OR workflow_key IS NOT NULL) AND review_status!='CLOSED'",**open_values)[0]['n'])
+  insight_key=(cache_key,version)
+  if not hasattr(self,'insight_cache'):self.insight_cache={}
+  if insight_key not in self.insight_cache:
+   grouped=self.sql.run(cte+f""" SELECT location,cast(cast(date_trunc('week',cast(business_date as date)) as date) as string) week,
+ classification,count(*) total,sum(cast(flagged as BIGINT)) flagged,
+ sum(CASE WHEN NOT flagged AND workflow_key IS NOT NULL AND review_status!='CLOSED' THEN 1 ELSE 0 END) tracked_unflagged,
+ coalesce(sum(round(excess,2)),0) excess,count(excess) estimated,
+ sum(CASE WHEN flagged AND review_status='CLOSED' THEN 1 ELSE 0 END) closed,
+ sum(CASE WHEN flagged AND review_status='FOLLOW_UP' THEN 1 ELSE 0 END) follow_up,
+ count(DISTINCT CASE WHEN flagged THEN business_date END) active_days,
+ min(business_date) first_date,max(business_date) last_date
+ FROM q WHERE {base} GROUP BY location,date_trunc('week',cast(business_date as date)),classification""",**values)
+   if len(self.insight_cache)>=16:self.insight_cache.clear()
+   self.insight_cache[insight_key]=build_insights(grouped)
+  investigations=self.insight_cache[insight_key]
   keys=[row['ticket_key'] for row in rows]
   histories=self.sql.run(f"SELECT events FROM {self.table} VERSION AS OF {version} WHERE array_contains(from_json(:keys,'array<string>'),ticket_key)",keys=json.dumps(keys)) if keys else []
   events=[json.loads(row['events'])[-1] for row in histories if json.loads(row['events'])]
   if self.completed()!=pub['update']:raise Unavailable('Publication changed; reload')
-  return {'mode':'databricks','serverPaged':True,'label':'Real tickets','currency':None,'coverage':'Real tickets from the parallel pipeline. Statistical candidates require review; excess discounts are not confirmed losses.','publication':pub['update'],'tableVersions':pub['versions'],'workflowVersion':version,'summary':summary,'options':{'days':pub['days'],'locations':pub['locations']},'page':{'index':page,'size':25,'total':count},'tickets':[row_ticket(r) for r in rows],'archived':[],'reviews':[],'workflow':events,'workflowAvailable':True,'writable':True}
+  return {'mode':'databricks','serverPaged':True,'label':'Real tickets','currency':None,'coverage':'Real tickets from the parallel pipeline. Statistical candidates require review; excess discounts are not confirmed losses.','publication':pub['update'],'tableVersions':pub['versions'],'workflowVersion':version,'summary':summary,'investigations':investigations,'options':{'days':pub['days'],'locations':pub['locations']},'page':{'index':page,'size':25,'total':count},'tickets':[row_ticket(r) for r in rows],'archived':[],'reviews':[],'workflow':events,'workflowAvailable':True,'writable':True}
  def case_rows(self,pub,case_id):
   cache_key=(pub['update'],case_id)
   if not hasattr(self,'evidence_cache'):self.evidence_cache={}

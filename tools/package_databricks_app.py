@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def package():
  target=ROOT/'runtime/databricks_app_bundle';target.mkdir(parents=True,exist_ok=True)
  files=[(ROOT/'deploy/databricks_app'/n,Path(n)) for n in ['app.py','app.yaml','requirements.txt']]
- files += [(ROOT/'src/review_app'/n,Path('src/review_app')/n) for n in ['databricks_store.py','real_store.py','web.py','workflow.py']]
+ files += [(ROOT/'src/review_app'/n,Path('src/review_app')/n) for n in ['databricks_store.py','real_store.py','insights.py','web.py','workflow.py']]
  files += [(ROOT/'ui/review-hub/dist'/n,Path('static')/n) for n in ['index.html','app.mjs','domain.mjs','style.css']]
  allowed={str(dst) for _,dst in files}
  for p in target.rglob('*'):

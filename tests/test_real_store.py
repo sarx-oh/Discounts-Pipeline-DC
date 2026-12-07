@@ -25,6 +25,7 @@ class RealStoreTests(unittest.TestCase):
     self.calls.append((q,params))
     if q.startswith('DESCRIBE HISTORY'):return [{'version':'4'}]
     if ' AS key,' in q:return []
+    if 'GROUP BY location,date_trunc' in q:return []
     if 'count(*) total' in q:return [{'total':'2000000','flagged':'100000','scorable':'90000','excess':'200000'}]
     if 'SELECT count(*) n' in q:return [{'n':'51'}]
     if 'SELECT * FROM q' in q:return []
