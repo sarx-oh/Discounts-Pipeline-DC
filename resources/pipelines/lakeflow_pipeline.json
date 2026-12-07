@@ -1,0 +1,22 @@
+{
+  "catalog": "__CATALOG__",
+  "configuration": {
+    "applebees.events_path": "/Volumes/__CATALOG__/__SCHEMA__/__VOLUME__/input",
+    "applebees.fixed_precision": "true",
+    "applebees.ingestion_mode": "events",
+    "applebees.review_serving": "true",
+    "applebees.source_bronze": "__SOURCE_CATALOG__.__SOURCE_SCHEMA__"
+  },
+  "continuous": false,
+  "development": true,
+  "libraries": [
+    {
+      "file": {
+        "path": "__WORKSPACE_PIPELINE_FILE__"
+      }
+    }
+  ],
+  "name": "Applebees isolated discount review",
+  "schema": "__NEW_ISOLATED_SCHEMA__",
+  "serverless": true
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "table": "silver_checks",
+      "column": "ServiceCharge",
+      "non_exact_casts": 0,
+      "rows_checked": 2142846
+    },
+    {
+      "table": "silver_items_sold",
+      "column": "Quantity",
+      "non_exact_casts": 0,
+      "rows_checked": 28558925
+    },
+    {
+      "table": "silver_voids",
+      "column": "Quantity",
+      "non_exact_casts": 0,
+      "rows_checked": 178303
+    }
+  ]
+}

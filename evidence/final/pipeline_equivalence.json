@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "comparison": "Byte-for-byte exported remote FILE versus regenerated source from layer fragments and SQL files",
+  "pipeline_id": "6c369d89-ef37-4578-a5c6-eccf8c1a2826",
+  "remote_state": "IDLE",
+  "latest_update": {
+    "creation_time": "2026-12-07T00:31:17.854Z",
+    "state": "COMPLETED",
+    "update_id": "4a2b7791-459a-4206-95cf-10cde1bb915a"
+  },
+  "remote_source_sha256": "b140cdca696c39e81019e7fcba1d02cafe696d1c2c53a0913e4b85508330a566",
+  "build_options": {
+    "inline_parameters": true,
+    "refresh_policy": "incremental_strict",
+    "quality_refresh_policy": "incremental_strict",
+    "materialize_ticket_features": true
+  },
+  "configuration_semantics": {
+    "serverless": true,
+    "continuous": false,
+    "development": true,
+    "configuration": {
+      "applebees.fixed_precision": "true",
+      "applebees.ingestion_mode": "events",
+      "applebees.review_serving": "true"
+    }
+  },
+  "environment_values_parameterized": [
+    "name",
+    "catalog",
+    "schema",
+    "libraries.file.path",
+    "applebees.source_bronze",
+    "applebees.events_path"
+  ],
+  "remote_mutations": false
+}

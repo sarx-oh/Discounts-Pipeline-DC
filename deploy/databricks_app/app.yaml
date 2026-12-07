@@ -1,0 +1,17 @@
+command: ['gunicorn', '--bind', '0.0.0.0:$DATABRICKS_APP_PORT', '--workers', '1', '--threads', '8', '--timeout', '180', 'app:app']
+health_check:
+  path: /health
+  timeout_seconds: 60
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: PIPELINE_ID
+    value: "__PIPELINE_ID__"
+  - name: SOURCE_SCHEMA
+    value: __CATALOG__.__ISOLATED_SCHEMA__
+  - name: WORKFLOW_TABLE
+    value: __CATALOG__.__WORKFLOW_SCHEMA__.__WORKFLOW_TABLE__
+  - name: APP_ORIGIN
+    value: "https://__APP_HOST__"
+  - name: REAL_DATA
+    value: "true"

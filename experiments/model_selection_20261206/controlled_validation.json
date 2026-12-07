@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "model_version": "e185adbe7434558f96bfa6ad9014bcf902c8afe8d01cb0cbfce6dd1aca489173",
+  "checks": {
+    "monotonic_discount_contexts": 30,
+    "discount_levels_scored": 150,
+    "ineligible_missing_payments": 30,
+    "idempotent_replay": 30,
+    "missing_void_finite_prediction": 30
+  },
+  "scope": "30 synthetic contexts, five discount levels each. Accounting-preserving perturbations; no claim of real false-positive rate or precision.",
+  "context_results": [
+    {
+      "context": 0,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 1,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 2,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 3,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 4,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 5,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 6,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 7,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 8,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 9,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 10,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 11,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 12,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 13,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 14,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 15,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 16,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 17,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 18,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 19,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 20,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 21,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 22,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 23,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 24,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 25,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 26,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 27,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 28,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    },
+    {
+      "context": 29,
+      "low_discount_flag": false,
+      "high_discount_flag": true
+    }
+  ]
+}

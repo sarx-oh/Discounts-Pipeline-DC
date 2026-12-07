@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "publication": "4a2b7791-459a-4206-95cf-10cde1bb915a",
+  "transport": "Flask test client (no browser/socket)",
+  "sql": "Real Databricks, isolated QA table",
+  "identity": "Injected test proxy identity; deployed authentication checked separately",
+  "actions": [
+    {
+      "action": "FOLLOW_UP",
+      "status": "FOLLOW_UP",
+      "http": 200
+    },
+    {
+      "action": "RESUME",
+      "status": "PENDING",
+      "http": 200
+    }
+  ],
+  "idempotent": true,
+  "csrf_origin_rejection": true,
+  "actor_overridden_from_session": true,
+  "history_persisted": true,
+  "production_workflow_untouched": true
+}

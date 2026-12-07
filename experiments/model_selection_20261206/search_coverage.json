@@ -1,0 +1,134 @@
+{
+  "families": 6,
+  "tasks": 2,
+  "completed_trials": 300,
+  "eligible_candidates": 43,
+  "studies": [
+    {
+      "study": "logit_severity",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 20,
+      "best_has_warning": false,
+      "distinct_feature_masks": 14
+    },
+    {
+      "study": "logit_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 9,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    },
+    {
+      "study": "elasticnet_severity",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [
+        4
+      ],
+      "best_trial": 19,
+      "best_has_warning": false,
+      "distinct_feature_masks": 17
+    },
+    {
+      "study": "elasticnet_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [
+        5
+      ],
+      "best_trial": 21,
+      "best_has_warning": false,
+      "distinct_feature_masks": 15
+    },
+    {
+      "study": "hgb_severity",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 21,
+      "best_has_warning": false,
+      "distinct_feature_masks": 15
+    },
+    {
+      "study": "hgb_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 21,
+      "best_has_warning": false,
+      "distinct_feature_masks": 11
+    },
+    {
+      "study": "forest_severity",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 21,
+      "best_has_warning": false,
+      "distinct_feature_masks": 17
+    },
+    {
+      "study": "forest_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 21,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    },
+    {
+      "study": "extra_trees_severity",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 24,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    },
+    {
+      "study": "extra_trees_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 24,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    },
+    {
+      "study": "tan_severity",
+      "completed": 25,
+      "failed": 1,
+      "warning_trials": [],
+      "best_trial": 24,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    },
+    {
+      "study": "tan_occurrence",
+      "completed": 25,
+      "failed": 0,
+      "warning_trials": [],
+      "best_trial": 24,
+      "best_has_warning": false,
+      "distinct_feature_masks": 12
+    }
+  ],
+  "legacy_saga": {
+    "excluded": true,
+    "reason": "Repeated convergence failures; stopped and replaced by SGD elastic-net study",
+    "states": [
+      "TrialState.COMPLETE",
+      "TrialState.COMPLETE",
+      "TrialState.COMPLETE",
+      "TrialState.COMPLETE",
+      "TrialState.COMPLETE",
+      "TrialState.COMPLETE",
+      "TrialState.FAIL"
+    ]
+  },
+  "scope": "Finite reproducible search, not exhaustive. Completed means execution completed; warning trials are identified and none was selected. Quantile and Isolation Forest are additional fixed-parameter diagnostics."
+}

@@ -1,0 +1,6 @@
+{
+  "inline_parameters": true,
+  "refresh_policy": "incremental_strict",
+  "quality_refresh_policy": "incremental_strict",
+  "materialize_ticket_features": true
+}

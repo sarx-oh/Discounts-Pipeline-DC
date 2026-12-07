@@ -1,0 +1,420 @@
+{
+  "selection": {
+    "severity": {
+      "family": "forest",
+      "task": "severity",
+      "development_score": 0.1692158370848374,
+      "features": [
+        "log_gross",
+        "TrafficCount",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "other_share",
+        "gift_payment_present",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "payment_bits",
+        "dominant_category",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 1.3100304161198437,
+      "mae": 0.12776167867217006,
+      "rmse": 0.16972698954683396,
+      "mean_error": 0.009754615218238533,
+      "cutoff": 0.32861132617956323,
+      "flagged": 102,
+      "top50_overlap_baseline": 45,
+      "mse_gain_interval95_by_day": [
+        0.0014592207431844918,
+        0.0029100094301094943
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.21832662192642624
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.22268054565249024
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.18191528440925092
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.1954609485558912
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.1324554599422416
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.16560951946181796
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.1409154254347376
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.1710452823470435
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.1060252023498044
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.15119769240614372
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.16037388216050313
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.11502549215861096
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.1785287936779127
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.13012919813623883
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.13721830663953719
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.2107144164169679
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.18425420144356067
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.14478309112497048
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.25556066656234516
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.11437087040329197
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15174524995142896
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.1227959214932936
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18601480894198347
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.19298643179540922
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.12419794849844443
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.1767318301510731
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.1903125943297424
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.14336774557725843
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.13695124142765028
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.23294237284686511
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.11239977088883735
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.10947243049941946
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.09428772389747307
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.13863019590334733
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.16361881776170997
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.13612034365929887
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.17246440442928077
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20413653542281773
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.1541212238089555
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.13795112398335937
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.13175788846632874
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.19237314834272543
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.16405634527189064
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.1581963720479777
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.1483469630561846
+        }
+      ]
+    },
+    "occurrence": {
+      "family": "hgb",
+      "task": "occurrence",
+      "development_score": 0.2910217311991255,
+      "features": [
+        "log_lines",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "open_hour",
+        "day_of_week",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 1.998463958967477,
+      "log_loss": 0.2789946264522714,
+      "brier": 0.0810498645576034,
+      "mean_probability": 0.09915691575144323,
+      "observed_rate": 0.10277115066984768
+    }
+  },
+  "artifact": "runtime/selected_model_20261206/model.json",
+  "model_version": "e185adbe7434558f96bfa6ad9014bcf902c8afe8d01cb0cbfce6dd1aca489173",
+  "parity": {
+    "severity": {
+      "family": "forest",
+      "rows": 103495,
+      "max_absolute_error": 2.220446049250313e-16,
+      "features": [
+        "log_gross",
+        "TrafficCount",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "other_share",
+        "gift_payment_present",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "payment_bits",
+        "dominant_category",
+        "dominant_void_reason"
+      ],
+      "tree_count": 140
+    },
+    "occurrence": {
+      "family": "hgb",
+      "rows": 103495,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "features": [
+        "log_lines",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "open_hour",
+        "day_of_week",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "tree_count": 200
+    }
+  },
+  "seconds": 46.71628616563976,
+  "python": "3.13.5",
+  "sklearn": "1.8.0"
+}

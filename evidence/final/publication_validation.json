@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "pipeline_id": "6c369d89-ef37-4578-a5c6-eccf8c1a2826",
+  "update_id": "4a2b7791-459a-4206-95cf-10cde1bb915a",
+  "model_version": "e185adbe7434558f96bfa6ad9014bcf902c8afe8d01cb0cbfce6dd1aca489173",
+  "counts": [
+    {
+      "table": "ticket_events",
+      "rows": 2142847
+    },
+    {
+      "table": "bronze_checks",
+      "rows": 2142846
+    },
+    {
+      "table": "ticket_score_events",
+      "rows": 2142847
+    },
+    {
+      "table": "ticket_candidates_current",
+      "rows": 2142846
+    },
+    {
+      "table": "gold_review_tickets",
+      "rows": 2142846
+    }
+  ],
+  "duplicate_keys": 0,
+  "summary": {
+    "total": "2142846",
+    "flagged": "10603",
+    "scorable": "10594",
+    "excess": "190851.97999999992",
+    "unestimated": "9"
+  },
+  "statuses": [
+    {
+      "scoring_status": "SCORED",
+      "classification": "NOT_FLAGGED",
+      "n": "2052379"
+    },
+    {
+      "scoring_status": "INELIGIBLE",
+      "classification": "NOT_FLAGGED",
+      "n": "79864"
+    },
+    {
+      "scoring_status": "SCORED",
+      "classification": "STATISTICAL_ONLY",
+      "n": "8468"
+    },
+    {
+      "scoring_status": "SCORED",
+      "classification": "OVERLAP",
+      "n": "1010"
+    },
+    {
+      "scoring_status": "INELIGIBLE",
+      "classification": "POLICY_ONLY",
+      "n": "9"
+    },
+    {
+      "scoring_status": "SCORED",
+      "classification": "POLICY_ONLY",
+      "n": "1116"
+    }
+  ],
+  "raw_ticket_parity_cases": 125,
+  "original_source_version": 1,
+  "sarah_job_settings_unchanged": true,
+  "real_store_paging_filters_receipt": "PASS"
+}

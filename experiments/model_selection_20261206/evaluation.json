@@ -1,0 +1,2196 @@
+{
+  "scope": "Retrospective previously explored final period; tuning and calibration share development window. No fraud labels.",
+  "train_end": "2026-06-30",
+  "calibration_end": "2026-07-25",
+  "evaluation_end": "2026-08-20",
+  "n": 21796,
+  "positive": 2240,
+  "results": [
+    {
+      "family": "baseline",
+      "task": "severity",
+      "development_score": null,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "TrafficCount",
+        "category_count",
+        "dominant_category_share",
+        "LocationId",
+        "channel_name",
+        "open_hour",
+        "day_of_week",
+        "payment_bits",
+        "dominant_category"
+      ],
+      "seconds_fit_predict": 1.2922100722789764e-06,
+      "mae": 0.138018385317791,
+      "rmse": 0.17595604928837208,
+      "mean_error": 0.012874283153158512,
+      "cutoff": 0.3538590008797964,
+      "flagged": 95,
+      "top50_overlap_baseline": 50,
+      "mse_gain_interval95_by_day": [
+        0.0,
+        0.0
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.21493956855472388
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.21812221319629244
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.1953844557897935
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.1958084329485967
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.15562644107356013
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.16436682266477015
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.14503049526875167
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.17882060291300766
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.13102410945075235
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.1654571928238038
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.15008639794105338
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.13862054155385592
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.19101800844737865
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.12158110755379357
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.12893575175935562
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.20612782245989847
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.18014123338059723
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.16736010323857378
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.2741513930898811
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.12265109252841877
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.16522376533667718
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.13513867666725218
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.19058554949449094
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.17992265856191356
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.14017693809429602
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.17101780538342412
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.1809535200916534
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.14291523933120912
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.17515310337282186
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.2351677066442424
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.14293436918639782
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.11566875110178079
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.12749595441291242
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.16425560282566565
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.14715931589201914
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.15345922679992732
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.18216379405939778
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20475191847748178
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.1494703624758085
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.1453527502843808
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.14137269362506172
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.1962931640305098
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.17659789564499537
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.11214644556680975
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.16985665357941573
+        }
+      ]
+    },
+    {
+      "family": "logit",
+      "task": "severity",
+      "development_score": 0.17385395801146503,
+      "features": [
+        "log_gross",
+        "TrafficCount",
+        "category_count",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "other_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "LocationId",
+        "channel_name",
+        "day_of_week",
+        "payment_bits",
+        "dominant_category",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 0.22050804179161787,
+      "mae": 0.1316170868847467,
+      "rmse": 0.17067189605351774,
+      "mean_error": 0.012576743861107133,
+      "cutoff": 0.35075877867880173,
+      "flagged": 93,
+      "top50_overlap_baseline": 46,
+      "mse_gain_interval95_by_day": [
+        0.001320975275494351,
+        0.0023582780024238616
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.21857703437862683
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.2148697399510209
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.18768528777911658
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.19612630115663915
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.14622396619550582
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.15357717200075402
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.1350216602912984
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.16456622125840076
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.11887398582545923
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.15195052134843573
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.15057619948946968
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.13409510507589562
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.18931933967646358
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.12070547715509025
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.1419959423998291
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.21045538259263274
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.17147284146121275
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.16574562242099058
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.27221467152734313
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.12040678928662739
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15942035033169727
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.12650225683114383
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18599459051924871
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.18073558457386316
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.12024108728394871
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.1744893130874759
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.17313482592704876
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.1397636776559049
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.15846384845323278
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.2292065476849978
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.11809379194588171
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.10857482427177828
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.12678197545910785
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.1466081569445241
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.14794757043747572
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.15035178330034743
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.1599799529285742
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.21115171394869997
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.1422771040542654
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.13574398863397152
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.13912934088163914
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.19232430357231212
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.1734648584126034
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.1104631272968288
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.17067570084175318
+        }
+      ]
+    },
+    {
+      "family": "elasticnet",
+      "task": "severity",
+      "development_score": 0.17513234334092748,
+      "features": [
+        "log_lines",
+        "TrafficCount",
+        "gross_per_unit",
+        "category_concentration",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "hour_cos",
+        "payment_mixed",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_gross_ratio",
+        "void_units",
+        "day_of_week",
+        "dominant_subcategory"
+      ],
+      "seconds_fit_predict": 0.04868083307519555,
+      "mae": 0.1357407166934506,
+      "rmse": 0.17452077150950035,
+      "mean_error": 0.015522868829011426,
+      "cutoff": 0.335692625235434,
+      "flagged": 97,
+      "top50_overlap_baseline": 47,
+      "mse_gain_interval95_by_day": [
+        -0.0001163414782226173,
+        0.0011064479998226316
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.22058151185758157
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.23502067132177937
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.18678389745985566
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.2045511127576354
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.14612989738500978
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.14516930777524711
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.13879584911203793
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.1644374184792929
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.12558226130001138
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.157687270814759
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.15475522295207061
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.13276515838666483
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.19618081069261578
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.1279007704800372
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.14086328278418647
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.20813981144521335
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.16784540705913537
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.16302949514212722
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.26354459495914623
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.12155258898833883
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15493273920060904
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.1297271905085205
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18292456126447798
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.18941007963460996
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.12414553653075917
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.1786854124275469
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.18449712636668053
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.14169163426208553
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.1578297303220435
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.23213879737282528
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.11644800863873757
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.11114896732468035
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.13563474564117278
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.15601705949360112
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.15079007315636497
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.15671173180807244
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.17855637590366533
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20659430401969714
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.1494447440803454
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.14020432007952918
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.1423649012070573
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.1949669524417743
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.1804825968936699
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.13527585122082253
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.16275979373811633
+        }
+      ]
+    },
+    {
+      "family": "hgb",
+      "task": "severity",
+      "development_score": 0.17209488061919803,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "TrafficCount",
+        "category_count",
+        "category_concentration",
+        "seat_count",
+        "order_span_minutes",
+        "weekend",
+        "hour_cos",
+        "card_share",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_units",
+        "void_reason_count",
+        "channel_name",
+        "payment_bits",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 0.3979946253821254,
+      "mae": 0.1311188218753124,
+      "rmse": 0.17238427844644366,
+      "mean_error": 0.011097371222221073,
+      "cutoff": 0.34679203328403113,
+      "flagged": 97,
+      "top50_overlap_baseline": 47,
+      "mse_gain_interval95_by_day": [
+        0.0005189432590617209,
+        0.0019342754080128306
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.22897349759511532
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.21035379717224512
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.1750013526284714
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.19749910815518915
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.15110277124952468
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.159696695318833
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.1354993203926787
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.17277199192467294
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.13264854023820147
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.15487759601468168
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.1686495146326311
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.13786247668813842
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.19577162522844233
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.13821408416862133
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.1386542808593961
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.20311981153648195
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.17873411595852307
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.16388410540335652
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.2553049704361969
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.11193777534586759
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15647249706199048
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.13394540723154355
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18422861004676636
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.19286333789493065
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.11892989379503767
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.176958402150658
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.18647068214990917
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.13908451265654223
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.14105623219538393
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.23507223811314015
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.11687343766650077
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.114761016325303
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.11285759883401755
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.13417831136670802
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.15748696211527557
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.14415783563503404
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.16074637493754942
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20680361405147052
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.15219485292222143
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.13759366287013106
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.1463527052054135
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.18841175890031814
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.16328057241094365
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.16115696424646164
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.17265432996332664
+        }
+      ]
+    },
+    {
+      "family": "forest",
+      "task": "severity",
+      "development_score": 0.1692158370848374,
+      "features": [
+        "log_gross",
+        "TrafficCount",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "other_share",
+        "gift_payment_present",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "payment_bits",
+        "dominant_category",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 1.3100304161198437,
+      "mae": 0.12776167867217006,
+      "rmse": 0.16972698954683396,
+      "mean_error": 0.009754615218238533,
+      "cutoff": 0.32861132617956323,
+      "flagged": 102,
+      "top50_overlap_baseline": 45,
+      "mse_gain_interval95_by_day": [
+        0.0014592207431844918,
+        0.0029100094301094943
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.21832662192642624
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.22268054565249024
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.18191528440925092
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.1954609485558912
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.1324554599422416
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.16560951946181796
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.1409154254347376
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.1710452823470435
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.1060252023498044
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.15119769240614372
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.16037388216050313
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.11502549215861096
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.1785287936779127
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.13012919813623883
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.13721830663953719
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.2107144164169679
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.18425420144356067
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.14478309112497048
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.25556066656234516
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.11437087040329197
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15174524995142896
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.1227959214932936
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18601480894198347
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.19298643179540922
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.12419794849844443
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.1767318301510731
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.1903125943297424
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.14336774557725843
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.13695124142765028
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.23294237284686511
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.11239977088883735
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.10947243049941946
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.09428772389747307
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.13863019590334733
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.16361881776170997
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.13612034365929887
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.17246440442928077
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20413653542281773
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.1541212238089555
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.13795112398335937
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.13175788846632874
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.19237314834272543
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.16405634527189064
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.1581963720479777
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.1483469630561846
+        }
+      ]
+    },
+    {
+      "family": "extra_trees",
+      "task": "severity",
+      "development_score": 0.17253008580573054,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "category_count",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "LocationId",
+        "channel_name",
+        "open_hour",
+        "day_of_week",
+        "dominant_category",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 0.7262869169935584,
+      "mae": 0.1323913363964539,
+      "rmse": 0.17184762263550762,
+      "mean_error": 0.012364460152471009,
+      "cutoff": 0.34582187718556184,
+      "flagged": 96,
+      "top50_overlap_baseline": 48,
+      "mse_gain_interval95_by_day": [
+        0.0008938877639299168,
+        0.0020510868929898866
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.23123620006991596
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.22589742423675618
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.18484644957162194
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.20285578941461374
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.13986905077723527
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.15522794594331807
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.1425226433913486
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.1696727619841726
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.11261568473566123
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.1502126460111485
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.15839414976264327
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.11883363887553625
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.1871788731804765
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.1358914068352301
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.13175317491647948
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.21127183590810195
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.17260452184056924
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.15161973932722456
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.25444748567845493
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.10504619205235197
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.15375934968965096
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.12842181850247364
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.18491503651907254
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.18005099728160723
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.12145672395492278
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.17635595012101254
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.18462042674525933
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.1367351738395036
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.14882652179883066
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.2355355367386765
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.10686906337067119
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.10955592251594347
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.10958938737714895
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.13845956883247898
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.15977977199233123
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.14650609189067826
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.17964582427638315
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.20173461781513294
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.15633835213146896
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.12661362218377362
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.13081706849587443
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.19092967084178167
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.17209791029377725
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.14286259480845853
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.15564723568845215
+        }
+      ]
+    },
+    {
+      "family": "tan",
+      "task": "severity",
+      "development_score": 0.17690216437336426,
+      "features": [
+        "log_gross",
+        "TrafficCount",
+        "gross_per_unit",
+        "category_concentration",
+        "unique_items",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "cash_share",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_gross_ratio",
+        "void_reason_count",
+        "LocationId",
+        "open_hour",
+        "payment_bits",
+        "dominant_category",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 0.23093712516129017,
+      "mae": 0.12175573631398254,
+      "rmse": 0.17914217645873803,
+      "mean_error": 0.024831402254863452,
+      "cutoff": 0.3633176420955386,
+      "flagged": 107,
+      "top50_overlap_baseline": 42,
+      "mse_gain_interval95_by_day": [
+        -0.0020509538775421595,
+        -0.00013637372267492174
+      ],
+      "locations": [
+        {
+          "location": "1",
+          "n": 26,
+          "rmse": 0.22352892251945553
+        },
+        {
+          "location": "103",
+          "n": 23,
+          "rmse": 0.236323132660079
+        },
+        {
+          "location": "110",
+          "n": 24,
+          "rmse": 0.21153778185193506
+        },
+        {
+          "location": "112",
+          "n": 22,
+          "rmse": 0.20695274475261705
+        },
+        {
+          "location": "114",
+          "n": 21,
+          "rmse": 0.1640841270886448
+        },
+        {
+          "location": "115",
+          "n": 24,
+          "rmse": 0.17240902046649104
+        },
+        {
+          "location": "121",
+          "n": 21,
+          "rmse": 0.14511411413711975
+        },
+        {
+          "location": "137",
+          "n": 32,
+          "rmse": 0.18503305937671416
+        },
+        {
+          "location": "138",
+          "n": 21,
+          "rmse": 0.12559368780689512
+        },
+        {
+          "location": "14",
+          "n": 38,
+          "rmse": 0.12933760673723207
+        },
+        {
+          "location": "144",
+          "n": 28,
+          "rmse": 0.15470122635431796
+        },
+        {
+          "location": "145",
+          "n": 20,
+          "rmse": 0.15314910748755567
+        },
+        {
+          "location": "164",
+          "n": 25,
+          "rmse": 0.18722003769049048
+        },
+        {
+          "location": "166",
+          "n": 23,
+          "rmse": 0.12983051549756308
+        },
+        {
+          "location": "168",
+          "n": 20,
+          "rmse": 0.12355002772222795
+        },
+        {
+          "location": "170",
+          "n": 24,
+          "rmse": 0.22542986283542535
+        },
+        {
+          "location": "171",
+          "n": 22,
+          "rmse": 0.19036529283722314
+        },
+        {
+          "location": "173",
+          "n": 37,
+          "rmse": 0.154591400171683
+        },
+        {
+          "location": "181",
+          "n": 23,
+          "rmse": 0.2846175192230918
+        },
+        {
+          "location": "183",
+          "n": 24,
+          "rmse": 0.11400575733379062
+        },
+        {
+          "location": "187",
+          "n": 35,
+          "rmse": 0.16367831245337072
+        },
+        {
+          "location": "195",
+          "n": 31,
+          "rmse": 0.15417489211164637
+        },
+        {
+          "location": "197",
+          "n": 26,
+          "rmse": 0.20506260100261156
+        },
+        {
+          "location": "198",
+          "n": 31,
+          "rmse": 0.20031532784616848
+        },
+        {
+          "location": "20",
+          "n": 22,
+          "rmse": 0.13801857879225174
+        },
+        {
+          "location": "31",
+          "n": 24,
+          "rmse": 0.17944642186485296
+        },
+        {
+          "location": "33",
+          "n": 22,
+          "rmse": 0.23266594262317236
+        },
+        {
+          "location": "34",
+          "n": 22,
+          "rmse": 0.12646723107514596
+        },
+        {
+          "location": "38",
+          "n": 21,
+          "rmse": 0.18064538078778927
+        },
+        {
+          "location": "39",
+          "n": 29,
+          "rmse": 0.26073469466513133
+        },
+        {
+          "location": "42",
+          "n": 20,
+          "rmse": 0.10037535171824642
+        },
+        {
+          "location": "5",
+          "n": 34,
+          "rmse": 0.12711615208992585
+        },
+        {
+          "location": "50",
+          "n": 33,
+          "rmse": 0.11493082684542948
+        },
+        {
+          "location": "6",
+          "n": 24,
+          "rmse": 0.1321159390869848
+        },
+        {
+          "location": "66",
+          "n": 24,
+          "rmse": 0.14800147350345474
+        },
+        {
+          "location": "73",
+          "n": 30,
+          "rmse": 0.13735938289608896
+        },
+        {
+          "location": "74",
+          "n": 20,
+          "rmse": 0.15757470459015946
+        },
+        {
+          "location": "75",
+          "n": 25,
+          "rmse": 0.2204541877738194
+        },
+        {
+          "location": "86",
+          "n": 24,
+          "rmse": 0.15773789090649074
+        },
+        {
+          "location": "87",
+          "n": 28,
+          "rmse": 0.13275830358884724
+        },
+        {
+          "location": "9",
+          "n": 22,
+          "rmse": 0.13315087497246894
+        },
+        {
+          "location": "90",
+          "n": 35,
+          "rmse": 0.19676064337392543
+        },
+        {
+          "location": "92",
+          "n": 21,
+          "rmse": 0.1726026621251277
+        },
+        {
+          "location": "94",
+          "n": 26,
+          "rmse": 0.09601641823803593
+        },
+        {
+          "location": "96",
+          "n": 35,
+          "rmse": 0.15710568978682
+        }
+      ]
+    },
+    {
+      "family": "baseline",
+      "task": "occurrence",
+      "development_score": null,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "TrafficCount",
+        "category_count",
+        "dominant_category_share",
+        "LocationId",
+        "channel_name",
+        "open_hour",
+        "day_of_week",
+        "payment_bits",
+        "dominant_category"
+      ],
+      "seconds_fit_predict": 8.624978363513947e-06,
+      "log_loss": 0.2995987349966926,
+      "brier": 0.08677397733676766,
+      "mean_probability": 0.1009952834617627,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "logit",
+      "task": "occurrence",
+      "development_score": 0.2964326902020088,
+      "features": [
+        "log_lines",
+        "TrafficCount",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "other_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "LocationId",
+        "channel_name",
+        "day_of_week",
+        "payment_bits",
+        "dominant_category",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 0.7204033327288926,
+      "log_loss": 0.2854960345205895,
+      "brier": 0.08270768889373448,
+      "mean_probability": 0.09882023272672302,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "elasticnet",
+      "task": "occurrence",
+      "development_score": 0.3023292055948412,
+      "features": [
+        "log_lines",
+        "TrafficCount",
+        "gross_per_line",
+        "gross_per_unit",
+        "category_concentration",
+        "seat_count",
+        "order_span_minutes",
+        "hour_cos",
+        "payment_mixed",
+        "card_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_gross_ratio",
+        "void_units",
+        "channel_name",
+        "day_of_week",
+        "payment_bits",
+        "dominant_subcategory"
+      ],
+      "seconds_fit_predict": 0.6087581673637033,
+      "log_loss": 0.2929209993340871,
+      "brier": 0.0847297539872305,
+      "mean_probability": 0.10135941402326558,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "hgb",
+      "task": "occurrence",
+      "development_score": 0.2910217311991255,
+      "features": [
+        "log_lines",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "modifier_share",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "gift_payment_present",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "open_hour",
+        "day_of_week",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 1.998463958967477,
+      "log_loss": 0.2789946264522714,
+      "brier": 0.0810498645576034,
+      "mean_probability": 0.09915691575144323,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "forest",
+      "task": "occurrence",
+      "development_score": 0.29246398187902534,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "category_count",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "LocationId",
+        "channel_name",
+        "open_hour",
+        "day_of_week",
+        "dominant_category",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 14.73676829226315,
+      "log_loss": 0.2802328158058561,
+      "brier": 0.08118771914388917,
+      "mean_probability": 0.09831312863845514,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "extra_trees",
+      "task": "occurrence",
+      "development_score": 0.29374247219467153,
+      "features": [
+        "log_gross",
+        "log_lines",
+        "category_count",
+        "dominant_category_share",
+        "gross_per_line",
+        "unit_count",
+        "gross_per_unit",
+        "category_concentration",
+        "subcategory_count",
+        "unique_items",
+        "seat_count",
+        "order_span_minutes",
+        "duration_minutes",
+        "weekend",
+        "hour_sin",
+        "hour_cos",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "cash_share",
+        "tip_zero",
+        "log_tip",
+        "tip_gross_ratio",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "LocationId",
+        "channel_name",
+        "open_hour",
+        "day_of_week",
+        "dominant_category",
+        "dominant_subcategory",
+        "dominant_void_reason"
+      ],
+      "seconds_fit_predict": 6.712741916999221,
+      "log_loss": 0.28068268919729306,
+      "brier": 0.08109905418402574,
+      "mean_probability": 0.09894987428361353,
+      "observed_rate": 0.10277115066984768
+    },
+    {
+      "family": "tan",
+      "task": "occurrence",
+      "development_score": 0.3267737540908803,
+      "features": [
+        "dominant_category_share",
+        "unit_count",
+        "gross_per_unit",
+        "unique_items",
+        "seat_count",
+        "order_span_minutes",
+        "weekend",
+        "payment_count",
+        "payment_mixed",
+        "card_share",
+        "gift_payment_present",
+        "log_tip",
+        "void_present",
+        "void_count",
+        "void_amount",
+        "void_gross_ratio",
+        "void_units",
+        "void_unit_ratio",
+        "void_reason_count",
+        "item_pos_source_count",
+        "day_of_week"
+      ],
+      "seconds_fit_predict": 1.180892915930599,
+      "log_loss": 0.3170214587081677,
+      "brier": 0.08988748094330246,
+      "mean_probability": 0.10942517717247706,
+      "observed_rate": 0.10277115066984768
+    }
+  ],
+  "selection_rule": "Development score first; confirm stability and final metrics without selecting another candidate on test."
+}

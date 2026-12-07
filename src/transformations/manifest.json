@@ -1,0 +1,96 @@
+{
+  "assembly_parts": [
+    "src/transformations/shared/runtime.py",
+    "src/transformations/bronze/events.py",
+    "src/transformations/silver/preparation.py",
+    "src/transformations/shared/register_queries.py",
+    "src/quality/declarative_equivalence.py",
+    "src/scoring/stream_declarations.py",
+    "src/transformations/gold/review_serving.py"
+  ],
+  "queries": [
+    {
+      "name": "eda_parameters",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_parameters.sql"
+    },
+    {
+      "name": "eda_payment_summary",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_payment_summary.sql"
+    },
+    {
+      "name": "eda_void_summary",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_void_summary.sql"
+    },
+    {
+      "name": "eda_tickets",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_tickets.sql"
+    },
+    {
+      "name": "silver_item_quality",
+      "kind": "materialized_view",
+      "path": "src/transformations/silver/silver_item_quality.sql"
+    },
+    {
+      "name": "silver_ticket_quality",
+      "kind": "materialized_view",
+      "path": "src/transformations/silver/silver_ticket_quality.sql"
+    },
+    {
+      "name": "silver_reference_quality",
+      "kind": "materialized_view",
+      "path": "src/transformations/silver/silver_reference_quality.sql"
+    },
+    {
+      "name": "gold_ticket_metrics",
+      "kind": "materialized_view",
+      "path": "src/transformations/gold/gold_ticket_metrics.sql"
+    },
+    {
+      "name": "gold_daily_location_channel",
+      "kind": "materialized_view",
+      "path": "src/transformations/gold/gold_daily_location_channel.sql"
+    },
+    {
+      "name": "gold_discount_type_daily",
+      "kind": "materialized_view",
+      "path": "src/transformations/gold/gold_discount_type_daily.sql"
+    },
+    {
+      "name": "eda_employee_ticket",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_employee_ticket.sql"
+    },
+    {
+      "name": "eda_employee_discounts",
+      "kind": "temporary_view",
+      "path": "src/transformations/silver/eda_employee_discounts.sql"
+    },
+    {
+      "name": "gold_employee_ticket_activity",
+      "kind": "materialized_view",
+      "path": "src/transformations/gold/gold_employee_ticket_activity.sql"
+    },
+    {
+      "name": "gold_employee_activity_daily",
+      "kind": "materialized_view",
+      "path": "src/transformations/gold/gold_employee_activity_daily.sql"
+    }
+  ],
+  "query_metadata": {
+    "source_sha256": {
+      "src/transformations/silver/02_silver_preparacion.ipynb": "5647b61e50404ed57eea7ff3185da7fc14af7bcee5480b7ce6b1933efd8da528",
+      "src/transformations/gold/03_gold_metricas.ipynb": "266624f66e910813e13e851bc1d70f897a494876e1329f0d5858265a886746a8"
+    },
+    "excluded": [
+      "gold_review_thresholds",
+      "gold_review_cases",
+      "threshold_snapshot_*",
+      "threshold_run_history"
+    ],
+    "status": "GENERATED_NOT_REMOTE_VALIDATED"
+  }
+}

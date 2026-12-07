@@ -1,0 +1,349 @@
+{
+  "scope": "July development validation, three seeded permutations. Correlated variables can share or mask importance; no causal interpretation.",
+  "results": {
+    "severity": [
+      {
+        "feature": "log_gross",
+        "loss_increase_mean": 0.014322758989946746,
+        "std": 0.0007348301304735271
+      },
+      {
+        "feature": "duration_minutes",
+        "loss_increase_mean": 0.006699906676818561,
+        "std": 0.0004910900743585833
+      },
+      {
+        "feature": "tip_gross_ratio",
+        "loss_increase_mean": 0.0042730463889680175,
+        "std": 0.00011736287959594491
+      },
+      {
+        "feature": "category_concentration",
+        "loss_increase_mean": 0.0035331258313861615,
+        "std": 0.00013778758409254297
+      },
+      {
+        "feature": "dominant_category_share",
+        "loss_increase_mean": 0.0018714159417881533,
+        "std": 0.00022186411648674733
+      },
+      {
+        "feature": "hour_cos",
+        "loss_increase_mean": 0.0018111534737948465,
+        "std": 0.00031190884506008415
+      },
+      {
+        "feature": "log_tip",
+        "loss_increase_mean": 0.0015433465301038045,
+        "std": 5.055458324158989e-05
+      },
+      {
+        "feature": "modifier_share",
+        "loss_increase_mean": 0.0006368920292923278,
+        "std": 6.412030762992131e-05
+      },
+      {
+        "feature": "unique_items",
+        "loss_increase_mean": 0.0006350931248548705,
+        "std": 0.00015825740744783117
+      },
+      {
+        "feature": "order_span_minutes",
+        "loss_increase_mean": 0.0004920649355276696,
+        "std": 0.00031536934645233353
+      },
+      {
+        "feature": "seat_count",
+        "loss_increase_mean": 0.00022804261172990983,
+        "std": 6.258096236329044e-05
+      },
+      {
+        "feature": "unit_count",
+        "loss_increase_mean": 9.216622125030975e-05,
+        "std": 0.000158006321696198
+      },
+      {
+        "feature": "cash_share",
+        "loss_increase_mean": 6.516726778221793e-05,
+        "std": 3.890360501192481e-06
+      },
+      {
+        "feature": "payment_bits",
+        "loss_increase_mean": 6.309384527187582e-05,
+        "std": 3.664444173410425e-05
+      },
+      {
+        "feature": "void_gross_ratio",
+        "loss_increase_mean": 2.3206366932944828e-05,
+        "std": 1.610655113005473e-05
+      },
+      {
+        "feature": "card_share",
+        "loss_increase_mean": 2.1350160800163536e-05,
+        "std": 2.3315241009368624e-05
+      },
+      {
+        "feature": "void_unit_ratio",
+        "loss_increase_mean": 1.738785359148287e-05,
+        "std": 4.865828526659922e-06
+      },
+      {
+        "feature": "payment_mixed",
+        "loss_increase_mean": 1.2336050808942067e-05,
+        "std": 2.19378677679841e-06
+      },
+      {
+        "feature": "void_reason_count",
+        "loss_increase_mean": 2.3019500074439314e-06,
+        "std": 1.19536267020436e-07
+      },
+      {
+        "feature": "gift_payment_present",
+        "loss_increase_mean": 1.3465305409206725e-06,
+        "std": 1.0631379946478128e-05
+      },
+      {
+        "feature": "payment_count",
+        "loss_increase_mean": 1.2848267976206529e-06,
+        "std": 2.475972112183988e-06
+      },
+      {
+        "feature": "item_pos_source_count",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "dominant_category",
+        "loss_increase_mean": -8.355426849478616e-08,
+        "std": 1.4921542661296056e-06
+      },
+      {
+        "feature": "void_amount",
+        "loss_increase_mean": -1.2274242838783422e-07,
+        "std": 8.678394663319578e-06
+      },
+      {
+        "feature": "void_present",
+        "loss_increase_mean": -1.3317207627113377e-06,
+        "std": 2.563445406385319e-07
+      },
+      {
+        "feature": "void_count",
+        "loss_increase_mean": -2.5028341730145196e-06,
+        "std": 1.920135708364429e-06
+      },
+      {
+        "feature": "dominant_void_reason",
+        "loss_increase_mean": -3.401407714552033e-06,
+        "std": 1.8124606039284658e-06
+      },
+      {
+        "feature": "other_share",
+        "loss_increase_mean": -5.25272962698109e-06,
+        "std": 3.609540608341153e-05
+      },
+      {
+        "feature": "subcategory_count",
+        "loss_increase_mean": -2.712294487370685e-05,
+        "std": 3.786306472752102e-05
+      },
+      {
+        "feature": "weekend",
+        "loss_increase_mean": -3.269429473581886e-05,
+        "std": 4.213260330417082e-05
+      },
+      {
+        "feature": "TrafficCount",
+        "loss_increase_mean": -0.00016168431374149103,
+        "std": 0.00012106639280610434
+      },
+      {
+        "feature": "gross_per_line",
+        "loss_increase_mean": -0.00042929776119699875,
+        "std": 5.6650948373715146e-05
+      },
+      {
+        "feature": "gross_per_unit",
+        "loss_increase_mean": -0.0005866291208355042,
+        "std": 6.842240754235024e-05
+      }
+    ],
+    "occurrence": [
+      {
+        "feature": "cash_share",
+        "loss_increase_mean": 0.018101043407958244,
+        "std": 0.00013299556089091893
+      },
+      {
+        "feature": "tip_gross_ratio",
+        "loss_increase_mean": 0.017369765344285026,
+        "std": 0.0006523247556472593
+      },
+      {
+        "feature": "card_share",
+        "loss_increase_mean": 0.01567699984828787,
+        "std": 0.0003783443941740073
+      },
+      {
+        "feature": "dominant_subcategory",
+        "loss_increase_mean": 0.011226411997070085,
+        "std": 0.0007611032536740494
+      },
+      {
+        "feature": "duration_minutes",
+        "loss_increase_mean": 0.010364561023981608,
+        "std": 0.0006801639825856755
+      },
+      {
+        "feature": "order_span_minutes",
+        "loss_increase_mean": 0.008898968318342249,
+        "std": 0.00010509107354550405
+      },
+      {
+        "feature": "gift_payment_present",
+        "loss_increase_mean": 0.0046447502954780435,
+        "std": 0.00022065771204505058
+      },
+      {
+        "feature": "subcategory_count",
+        "loss_increase_mean": 0.004603877905792826,
+        "std": 0.00035343910129053167
+      },
+      {
+        "feature": "dominant_category_share",
+        "loss_increase_mean": 0.004124783518569523,
+        "std": 0.0005417886547324552
+      },
+      {
+        "feature": "modifier_share",
+        "loss_increase_mean": 0.002242757433992807,
+        "std": 0.00032149370817458235
+      },
+      {
+        "feature": "log_lines",
+        "loss_increase_mean": 0.001092014560866809,
+        "std": 7.792062100121838e-05
+      },
+      {
+        "feature": "category_concentration",
+        "loss_increase_mean": 0.0008867377798701207,
+        "std": 0.00012218223088546404
+      },
+      {
+        "feature": "gross_per_line",
+        "loss_increase_mean": 0.0008252312762210093,
+        "std": 0.0003673585119516733
+      },
+      {
+        "feature": "open_hour",
+        "loss_increase_mean": 0.0005697643360910535,
+        "std": 0.0002771724985424528
+      },
+      {
+        "feature": "day_of_week",
+        "loss_increase_mean": 0.0004548909679971865,
+        "std": 0.0002499673194530178
+      },
+      {
+        "feature": "log_tip",
+        "loss_increase_mean": 0.0002660981890181639,
+        "std": 9.50494706142766e-05
+      },
+      {
+        "feature": "gross_per_unit",
+        "loss_increase_mean": 0.00020064295405987828,
+        "std": 0.00012031754575627523
+      },
+      {
+        "feature": "unique_items",
+        "loss_increase_mean": 0.00015630908750939124,
+        "std": 5.405606478891658e-06
+      },
+      {
+        "feature": "tip_zero",
+        "loss_increase_mean": 0.00015135317587749997,
+        "std": 6.87040316045778e-05
+      },
+      {
+        "feature": "unit_count",
+        "loss_increase_mean": 0.00015115323114069565,
+        "std": 4.410588248236577e-05
+      },
+      {
+        "feature": "hour_cos",
+        "loss_increase_mean": 0.00012864579405262125,
+        "std": 5.7668259771601606e-05
+      },
+      {
+        "feature": "dominant_void_reason",
+        "loss_increase_mean": 0.0001252255368114167,
+        "std": 8.316887173345261e-05
+      },
+      {
+        "feature": "void_gross_ratio",
+        "loss_increase_mean": 2.1968986693302977e-05,
+        "std": 7.859881998641884e-06
+      },
+      {
+        "feature": "void_amount",
+        "loss_increase_mean": 1.2928490132217233e-05,
+        "std": 5.103597153036663e-06
+      },
+      {
+        "feature": "weekend",
+        "loss_increase_mean": 3.3846577021286648e-06,
+        "std": 2.0898506468767647e-06
+      },
+      {
+        "feature": "seat_count",
+        "loss_increase_mean": 2.8771010998629443e-06,
+        "std": 9.401963791872085e-05
+      },
+      {
+        "feature": "void_present",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "void_count",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "void_units",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "void_reason_count",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "item_pos_source_count",
+        "loss_increase_mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "void_unit_ratio",
+        "loss_increase_mean": -2.405127622586341e-05,
+        "std": 9.903063862902801e-06
+      },
+      {
+        "feature": "payment_count",
+        "loss_increase_mean": -4.157351244669464e-05,
+        "std": 8.165423903507046e-06
+      },
+      {
+        "feature": "payment_mixed",
+        "loss_increase_mean": -4.318032379492983e-05,
+        "std": 8.528991776854844e-06
+      },
+      {
+        "feature": "hour_sin",
+        "loss_increase_mean": -0.00018027323507178542,
+        "std": 4.4755424152652306e-05
+      }
+    ]
+  }
+}

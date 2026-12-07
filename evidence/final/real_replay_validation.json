@@ -1,0 +1,185 @@
+{
+  "status": "PASS",
+  "scope": "One content-identical revision of an existing real ticket; not a new business ticket or a fabricated correction. Prior synthetic tests cover new keys and content corrections.",
+  "counts": {
+    "ticket_events": 2142847,
+    "ticket_score_events": 2142847,
+    "ticket_candidates_current": 2142846,
+    "gold_review_tickets": 2142846
+  },
+  "new_event_rows": 1,
+  "new_scoring_rows": 1,
+  "same_case_and_prediction": true,
+  "plans": {
+    "gold_employee_activity_daily": {
+      "chosen": [
+        "GENERIC_AGGREGATE"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "gold_employee_ticket_activity": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "gold_discount_type_daily": {
+      "chosen": [
+        "GENERIC_AGGREGATE"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "gold_daily_location_channel": {
+      "chosen": [
+        "GENERIC_AGGREGATE"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "gold_ticket_metrics": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_ticket_quality": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "eda_tickets": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_reference_quality": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_item_quality": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "gold_review_tickets": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_discounts": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_payments": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_checks": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_items_sold": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_voids": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_taxes": {
+      "chosen": [
+        "ROW_BASED"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_INCREMENTAL"
+    },
+    "silver_dim_items": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_employees": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_revenue_centers": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_locations": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    }
+  },
+  "streaming_observations": {
+    "ticket_candidates_current": {
+      "num_upserted_rows": [
+        1
+      ],
+      "num_deleted_rows": [
+        0
+      ]
+    },
+    "bronze_checks": {
+      "num_upserted_rows": [
+        1
+      ],
+      "num_deleted_rows": [
+        0
+      ]
+    },
+    "ticket_score_events": {
+      "num_output_rows": [
+        1
+      ]
+    },
+    "ticket_events": {
+      "num_output_rows": [
+        0,
+        1
+      ]
+    }
+  },
+  "update_id": "8f15be57-99f4-4df6-b730-ae4c88edd393"
+}

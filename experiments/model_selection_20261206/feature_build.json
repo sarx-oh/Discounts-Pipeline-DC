@@ -1,0 +1,299 @@
+{
+  "rows": 103495,
+  "requested": 103495,
+  "missing_keys": 0,
+  "ineligible": 0,
+  "feature_version": "expanded-retrospective-v1",
+  "numeric": [
+    "log_gross",
+    "log_lines",
+    "TrafficCount",
+    "category_count",
+    "dominant_category_share",
+    "gross_per_line",
+    "unit_count",
+    "gross_per_unit",
+    "quantity_missing",
+    "category_concentration",
+    "subcategory_count",
+    "unique_items",
+    "modifier_share",
+    "seat_count",
+    "order_span_minutes",
+    "duration_minutes",
+    "duration_invalid",
+    "weekend",
+    "hour_sin",
+    "hour_cos",
+    "table_present",
+    "loyalty_present",
+    "payment_count",
+    "payment_mixed",
+    "card_share",
+    "cash_share",
+    "other_share",
+    "gift_payment_present",
+    "nonpos_payment_present",
+    "cashdebit_present",
+    "pettycash_present",
+    "payment_amount_missing",
+    "tip_observed",
+    "tip_zero",
+    "log_tip",
+    "tip_gross_ratio",
+    "void_present",
+    "void_count",
+    "void_amount",
+    "void_gross_ratio",
+    "void_units",
+    "void_unit_ratio",
+    "void_amount_missing",
+    "void_reason_count",
+    "item_channel_count",
+    "item_pos_source_count",
+    "payment_pos_source_count",
+    "item_employee_count",
+    "payment_employee_count"
+  ],
+  "categorical": [
+    "LocationId",
+    "channel_name",
+    "open_hour",
+    "day_of_week",
+    "payment_bits",
+    "dominant_category",
+    "dominant_subcategory",
+    "dominant_void_reason"
+  ],
+  "quality": {
+    "log_gross": {
+      "null": 0,
+      "distinct": 9300
+    },
+    "log_lines": {
+      "null": 0,
+      "distinct": 126
+    },
+    "TrafficCount": {
+      "null": 0,
+      "distinct": 101
+    },
+    "category_count": {
+      "null": 0,
+      "distinct": 6
+    },
+    "dominant_category_share": {
+      "null": 0,
+      "distinct": 32977
+    },
+    "gross_per_line": {
+      "null": 0,
+      "distinct": 34105
+    },
+    "unit_count": {
+      "null": 0,
+      "distinct": 137
+    },
+    "gross_per_unit": {
+      "null": 23,
+      "distinct": 34013
+    },
+    "quantity_missing": {
+      "null": 0,
+      "distinct": 1
+    },
+    "category_concentration": {
+      "null": 0,
+      "distinct": 37430
+    },
+    "subcategory_count": {
+      "null": 0,
+      "distinct": 22
+    },
+    "unique_items": {
+      "null": 0,
+      "distinct": 56
+    },
+    "modifier_share": {
+      "null": 0,
+      "distinct": 738
+    },
+    "seat_count": {
+      "null": 0,
+      "distinct": 17
+    },
+    "order_span_minutes": {
+      "null": 0,
+      "distinct": 407
+    },
+    "duration_minutes": {
+      "null": 0,
+      "distinct": 520
+    },
+    "duration_invalid": {
+      "null": 0,
+      "distinct": 1
+    },
+    "weekend": {
+      "null": 0,
+      "distinct": 2
+    },
+    "hour_sin": {
+      "null": 0,
+      "distinct": 930
+    },
+    "hour_cos": {
+      "null": 0,
+      "distinct": 872
+    },
+    "table_present": {
+      "null": 0,
+      "distinct": 1
+    },
+    "loyalty_present": {
+      "null": 0,
+      "distinct": 1
+    },
+    "payment_count": {
+      "null": 0,
+      "distinct": 9
+    },
+    "payment_mixed": {
+      "null": 0,
+      "distinct": 2
+    },
+    "card_share": {
+      "null": 0,
+      "distinct": 1981
+    },
+    "cash_share": {
+      "null": 0,
+      "distinct": 1266
+    },
+    "other_share": {
+      "null": 0,
+      "distinct": 2181
+    },
+    "gift_payment_present": {
+      "null": 0,
+      "distinct": 2
+    },
+    "nonpos_payment_present": {
+      "null": 0,
+      "distinct": 1
+    },
+    "cashdebit_present": {
+      "null": 0,
+      "distinct": 1
+    },
+    "pettycash_present": {
+      "null": 0,
+      "distinct": 1
+    },
+    "payment_amount_missing": {
+      "null": 0,
+      "distinct": 1
+    },
+    "tip_observed": {
+      "null": 0,
+      "distinct": 1
+    },
+    "tip_zero": {
+      "null": 0,
+      "distinct": 2
+    },
+    "log_tip": {
+      "null": 0,
+      "distinct": 2306
+    },
+    "tip_gross_ratio": {
+      "null": 0,
+      "distinct": 23818
+    },
+    "void_present": {
+      "null": 0,
+      "distinct": 2
+    },
+    "void_count": {
+      "null": 0,
+      "distinct": 27
+    },
+    "void_amount": {
+      "null": 0,
+      "distinct": 323
+    },
+    "void_gross_ratio": {
+      "null": 0,
+      "distinct": 1964
+    },
+    "void_units": {
+      "null": 0,
+      "distinct": 27
+    },
+    "void_unit_ratio": {
+      "null": 23,
+      "distinct": 260
+    },
+    "void_amount_missing": {
+      "null": 0,
+      "distinct": 1
+    },
+    "void_reason_count": {
+      "null": 0,
+      "distinct": 4
+    },
+    "item_channel_count": {
+      "null": 0,
+      "distinct": 1
+    },
+    "item_pos_source_count": {
+      "null": 0,
+      "distinct": 2
+    },
+    "payment_pos_source_count": {
+      "null": 0,
+      "distinct": 2
+    },
+    "item_employee_count": {
+      "null": 0,
+      "distinct": 1
+    },
+    "payment_employee_count": {
+      "null": 0,
+      "distinct": 1
+    },
+    "LocationId": {
+      "null": 0,
+      "distinct": 127
+    },
+    "channel_name": {
+      "null": 0,
+      "distinct": 15
+    },
+    "open_hour": {
+      "null": 0,
+      "distinct": 21
+    },
+    "day_of_week": {
+      "null": 0,
+      "distinct": 7
+    },
+    "payment_bits": {
+      "null": 0,
+      "distinct": 7
+    },
+    "dominant_category": {
+      "null": 0,
+      "distinct": 7
+    },
+    "dominant_subcategory": {
+      "null": 0,
+      "distinct": 52
+    },
+    "dominant_void_reason": {
+      "null": 0,
+      "distinct": 11
+    }
+  },
+  "runtime_seconds": 123.25787058379501
+}

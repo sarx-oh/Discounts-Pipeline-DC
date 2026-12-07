@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "counts_unchanged": true,
+  "update_id": "4a2b7791-459a-4206-95cf-10cde1bb915a",
+  "state": "COMPLETED",
+  "errors": [],
+  "plans": {
+    "gold_employee_activity_daily": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "gold_employee_ticket_activity": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "gold_discount_type_daily": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "gold_daily_location_channel": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "gold_ticket_metrics": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_ticket_quality": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "eda_tickets": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_reference_quality": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_item_quality": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "gold_review_tickets": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_discounts": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_voids": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_taxes": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_payments": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_items_sold": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_checks": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_INCREMENTAL_STRICT",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_locations": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_items": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_employees": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    },
+    "silver_dim_revenue_centers": {
+      "chosen": [
+        "NO_OP"
+      ],
+      "policy": "REFRESH_POLICY_AUTO",
+      "status": "INCREMENTALIZATION_STATUS_NO_OP"
+    }
+  },
+  "acceptance_gates": {},
+  "streaming_observations": {},
+  "metric_note": "Lists retain reported observations; absence is not measured zero. MV output cardinality is not work processed."
+}

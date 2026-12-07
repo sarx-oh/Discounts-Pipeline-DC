@@ -1,0 +1,36 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "optuna": "4.8.0",
+    "joblib": "1.5.3"
+  },
+  "sha256": {
+    "experiments/model_selection_20261206/audit_searches.py": "4e743612478d5f0fb30d8d7becc23f778e789d826ff4601610a15de0ea4080fc",
+    "experiments/model_selection_20261206/run_searches.py": "81c461b86acc8076908b69ffc5a6e2c941602891a4bfe9515c1ec875b95944a1",
+    "experiments/model_selection_20261206/controlled_selected.py": "ad7232053d18b3737062bf2a72db67ca60d2641f922a5ee2ba7e14c6821d66ba",
+    "experiments/model_selection_20261206/build_features.py": "ac9b9d323f705b34f4dfedadad3a6fcff138e9b139719ba47eb54c34488da4f2",
+    "experiments/model_selection_20261206/export_trees.py": "a0677740f0b292b3062d054ec9667ffd27fab9186b3e0459329bf066278fa6a3",
+    "experiments/model_selection_20261206/diagnostic_alternatives.py": "9ca4655fbadfd2b844c74f6a87baa947481ba35eb2ab238bc6f531a95fb7805e",
+    "experiments/model_selection_20261206/audit_remote.py": "eea572292719217f62fb8c284e0e58b869cc2dcc30608a76663740797a2d966b",
+    "experiments/model_selection_20261206/check_real_sources.py": "fe4fdf8fbb7467342e3206abaaea1509ac2a5864e3e245f5ef664302862c2135",
+    "experiments/model_selection_20261206/export_selected.py": "03d07623955bce6f36abb9c0d0fac1cd488beb8e7e80e19fe1c9216462cd0ac3",
+    "experiments/model_selection_20261206/importance_selected.py": "e18c921fd6c40b1620192fbfbdb6a162e6003805a273375e7174e76d5e6c40cd",
+    "experiments/model_selection_20261206/ablate_selected.py": "4beffafa4ebca8f6589b55412af4982f4ad055c50ce426f3bd97f16f6c3f9056",
+    "experiments/model_selection_20261206/evaluate_models.py": "ec707fb7a4ed8aa2bf6ceb859ff6edb66e7f8f19561a92a52944654c0ac545c1",
+    "experiments/model_selection_20261206/search_models.py": "1844ff1059b211d88c2d87f7abc68c8947d11f4446cdc8a839bfcfb58cefca0f",
+    "experiments/model_selection_20261206/audit_raw.py": "a162b80e4bba6b56394bfaa6aceabaf44f21463b578985834bee16f9a432c38f",
+    "experiments/model_selection_20261206/catalogue.py": "57e24499026469bfbb9931de3929a6a59c9589b11dcb5a7c84d5817e8c24f8f3",
+    "src/scoring/expanded_features.py": "f48033ef52fecec62ff823fd46204504b0409a6ff254c214e473ad56c11f12dc",
+    "src/scoring/tree_portable.py": "5d7cba1cd1b30d68aaa0f39fa29571a37bc7dde1bafc857b63a60465d4db8381",
+    "src/scoring/portable.py": "7ca80d615f03a67d7fe946dd068d193f897ba88aa8fc1a950d436ae8242801f5",
+    "runtime/selected_model_20261206/model.json": "1ffe2e1c21da6c08dc40953c84d6b56426e0defd91168721ab10ac81b7e6b94a",
+    "experiments/model_selection_20261206/private_features.pkl": "9284c757f5e3477b4e074aeb552aa96d8cdf7180553f0bd19f80786bf2175303"
+  },
+  "private_feature_table": "private_features.pkl is private, never part of app upload",
+  "original_data_manifest": "raw_audit.json",
+  "model_selection_protocol": "PROTOCOL.md"
+}

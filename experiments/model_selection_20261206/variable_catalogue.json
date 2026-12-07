@@ -1,0 +1,2648 @@
+{
+  "raw_fields": [
+    {
+      "field": "checks.BusinessDate",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "str": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 115,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "KEY_OR_TEMPORAL_SPLIT",
+      "reason": "Identity or temporal split. BusinessDate derives weekday; absolute date is not a predictor."
+    },
+    {
+      "field": "checks.CloseTime",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "str": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Discounts",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "list": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 240699,
+      "empty_arrays": 1928009,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Discounts[].Amount",
+      "present": 240699,
+      "null": 0,
+      "types": {
+        "float": 198822,
+        "int": 41877
+      },
+      "zero": 2,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 207.92,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 240699,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Discounts[].DiscountId",
+      "present": 240699,
+      "null": 0,
+      "types": {
+        "int": 240699
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 534,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 73,
+      "parent_objects": 240699,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Discounts[].DiscountName",
+      "present": 240699,
+      "null": 0,
+      "types": {
+        "str": 240699
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 73,
+      "parent_objects": 240699,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Discounts[].EmployeeId",
+      "present": 240699,
+      "null": 0,
+      "types": {
+        "int": 240699
+      },
+      "zero": 2,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 162307,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 240699,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Discounts[].ManagerId",
+      "present": 240699,
+      "null": 0,
+      "types": {
+        "int": 240699
+      },
+      "zero": 11467,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 162367,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 774,
+      "parent_objects": 240699,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.Id",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "int": 2142846
+      },
+      "zero": 0,
+      "negative": 3,
+      "numeric_min": -1,
+      "numeric_max": 1025357102,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "KEY_OR_TEMPORAL_SPLIT",
+      "reason": "Identity or temporal split. BusinessDate derives weekday; absolute date is not a predictor."
+    },
+    {
+      "field": "checks.ItemsSold",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "list": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 28558925,
+      "empty_arrays": 11508,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "list": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 275991,
+      "empty_arrays": 28282934,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts[].Amount",
+      "present": 275991,
+      "null": 0,
+      "types": {
+        "float": 95489,
+        "int": 180502
+      },
+      "zero": 166381,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 100,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 935,
+      "parent_objects": 275991,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts[].DiscountId",
+      "present": 275991,
+      "null": 0,
+      "types": {
+        "int": 275991
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 18,
+      "numeric_max": 529,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 33,
+      "parent_objects": 275991,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts[].DiscountName",
+      "present": 275991,
+      "null": 0,
+      "types": {
+        "str": 275991
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 33,
+      "parent_objects": 275991,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts[].EmployeeId",
+      "present": 275991,
+      "null": 0,
+      "types": {
+        "int": 275991
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1082,
+      "numeric_max": 162307,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 275991,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].Discounts[].ManagerId",
+      "present": 275991,
+      "null": 0,
+      "types": {
+        "int": 275991
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 239,
+      "numeric_max": 162301,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 731,
+      "parent_objects": 275991,
+      "missing": 0,
+      "disposition": "TARGET_RULES_EVIDENCE",
+      "reason": "Observed discounts are targets, reconciliation inputs, policy evidence; not response predictors."
+    },
+    {
+      "field": "checks.ItemsSold[].EmployeeId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 3283,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 162307,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_COUNTS_ONLY",
+      "reason": "Count participating employees without using their identities."
+    },
+    {
+      "field": "checks.ItemsSold[].GrossPrice",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "float": 8004059,
+        "int": 20554866
+      },
+      "zero": 19064916,
+      "negative": 6,
+      "numeric_min": -0.01,
+      "numeric_max": 780,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 16577,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemMajorCatId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 119,
+      "numeric_max": 300,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 7,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemMajorCatName",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "str": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 7,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemName",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "str": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemPLU",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 2149560,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 1800010,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemSubCatId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 210,
+      "numeric_max": 305,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 66,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].ItemSubCatName",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "str": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 61,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].OrderTime",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "str": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].ParentSequence",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 11879468,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 2930,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].PosSourceId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 21214729,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 16,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 7,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].Quantity",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28552093,
+        "float": 6832
+      },
+      "zero": 166881,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 50,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 24,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].RevenueCenterId",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 27,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 17,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].Seat",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 708273,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 60,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 61,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.ItemsSold[].Sequence",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "int": 28558925
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 5120,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.ItemsSold[].SoldPrice",
+      "present": 28558925,
+      "null": 0,
+      "types": {
+        "float": 7918238,
+        "int": 20640687
+      },
+      "zero": 19164030,
+      "negative": 766,
+      "numeric_min": -58.38,
+      "numeric_max": 780,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 28558925,
+      "missing": 0,
+      "disposition": "RECONCILIATION_EVIDENCE",
+      "reason": "Post-discount or discount-related amount, used for reconciliation/evidence, not prediction."
+    },
+    {
+      "field": "checks.LocationId",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "int": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 198,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 127,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "CANDIDATE_CONTEXT",
+      "reason": "Recorded baseline context; TrafficCount is not asserted to be a verified guest count."
+    },
+    {
+      "field": "checks.LoyaltyId",
+      "present": 2142846,
+      "null": 2142846,
+      "types": {
+        "NoneType": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "checks.OpenTime",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "str": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "list": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 2232092,
+      "empty_arrays": 3856,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].Amount",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "float": 1912059,
+        "int": 320033
+      },
+      "zero": 75579,
+      "negative": 3779,
+      "numeric_min": -400,
+      "numeric_max": 2500,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].EmployeeId",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "int": 2232092
+      },
+      "zero": 179,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 162307,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_COUNTS_ONLY",
+      "reason": "Count participating employees without using their identities."
+    },
+    {
+      "field": "checks.Payments[].Gratuity",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "int": 1928030,
+        "float": 304062
+      },
+      "zero": 1199128,
+      "negative": 1032961,
+      "numeric_min": -570.43,
+      "numeric_max": 6.48,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].IsCashDebit",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].IsCreditCard",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].IsGiftCard",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].IsGiftCert",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "checks.Payments[].IsNonPOS",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "checks.Payments[].IsPettyCash",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "bool": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "checks.Payments[].PayCatName",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "str": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 23,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Payments[].PayCatNo",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "int": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 52,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 23,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Payments[].PaymentCategoryId",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "int": 2232092
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 53,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 23,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Payments[].PosSourceId",
+      "present": 2232092,
+      "null": 0,
+      "types": {
+        "int": 2232092
+      },
+      "zero": 1850225,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 16,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 6,
+      "parent_objects": 2232092,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.RevenueCenterId",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "int": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 27,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 17,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "CANDIDATE_CONTEXT",
+      "reason": "Recorded baseline context; TrafficCount is not asserted to be a verified guest count."
+    },
+    {
+      "field": "checks.ServiceCharge",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "int": 2142846
+      },
+      "zero": 2142846,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 0,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "checks.TableName",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "str": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 364,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Tax",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "list": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 2569636,
+      "empty_arrays": 239160,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "RECONCILIATION_EVIDENCE",
+      "reason": "Post-discount or discount-related amount, used for reconciliation/evidence, not prediction."
+    },
+    {
+      "field": "checks.Tax[].Amount",
+      "present": 2569636,
+      "null": 0,
+      "types": {
+        "float": 2540056,
+        "int": 29580
+      },
+      "zero": 0,
+      "negative": 434,
+      "numeric_min": -2.82,
+      "numeric_max": 152.47,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 2569636,
+      "missing": 0,
+      "disposition": "RECONCILIATION_EVIDENCE",
+      "reason": "Post-discount or discount-related amount, used for reconciliation/evidence, not prediction."
+    },
+    {
+      "field": "checks.Tax[].TaxCategoryId",
+      "present": 2569636,
+      "null": 0,
+      "types": {
+        "int": 2569636
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 15,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 6,
+      "parent_objects": 2569636,
+      "missing": 0,
+      "disposition": "RECONCILIATION_EVIDENCE",
+      "reason": "Post-discount or discount-related amount, used for reconciliation/evidence, not prediction."
+    },
+    {
+      "field": "checks.Tax[].TaxCategoryName",
+      "present": 2569636,
+      "null": 0,
+      "types": {
+        "str": 2569636
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 6,
+      "parent_objects": 2569636,
+      "missing": 0,
+      "disposition": "RECONCILIATION_EVIDENCE",
+      "reason": "Post-discount or discount-related amount, used for reconciliation/evidence, not prediction."
+    },
+    {
+      "field": "checks.TrafficCount",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "int": 1275439,
+        "float": 867407
+      },
+      "zero": 190375,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 284,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 245,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "CANDIDATE_CONTEXT",
+      "reason": "Recorded baseline context; TrafficCount is not asserted to be a verified guest count."
+    },
+    {
+      "field": "checks.Voids",
+      "present": 2142846,
+      "null": 0,
+      "types": {
+        "list": 2142846
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 178303,
+      "empty_arrays": 2087726,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 2142846,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Voids[].Amount",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "float": 64533,
+        "int": 113770
+      },
+      "zero": 98068,
+      "negative": 3,
+      "numeric_min": -5,
+      "numeric_max": 100,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 534,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Voids[].EmployeeId",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1082,
+      "numeric_max": 162307,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "DERIVED_COUNTS_ONLY",
+      "reason": "Count participating employees without using their identities."
+    },
+    {
+      "field": "checks.Voids[].ItemId",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 16511,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Voids[].ItemName",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "str": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Voids[].ItemPLU",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178303
+      },
+      "zero": 23489,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 900100,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Voids[].ManagerId",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 239,
+      "numeric_max": 162367,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 802,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "EVIDENCE_ONLY",
+      "reason": "No verified authorization/role semantics; not a predictor of personal misconduct."
+    },
+    {
+      "field": "checks.Voids[].Quantity",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178119,
+        "float": 184
+      },
+      "zero": 768,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 10,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 8,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "checks.Voids[].VoidCategoryId",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "int": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 11,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 11,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "KEY_OR_REDUNDANT_ENCODING",
+      "reason": "Keys or redundant encodings; use diversity and interpretable categories instead of individual identifiers."
+    },
+    {
+      "field": "checks.Voids[].VoidCategoryName",
+      "present": 178303,
+      "null": 0,
+      "types": {
+        "str": 178303
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 11,
+      "parent_objects": 178303,
+      "missing": 0,
+      "disposition": "DERIVED_CANDIDATE_INPUT",
+      "reason": "Input to per-ticket derived features; retrospective association, not causality."
+    },
+    {
+      "field": "employees.AlternateEmployeeId",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "str": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.Borrowed",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "bool": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.DateOfBirth",
+      "present": 156975,
+      "null": 9184,
+      "types": {
+        "NoneType": 9184,
+        "str": 147791
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.Deleted",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "bool": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.HireDate",
+      "present": 156975,
+      "null": 5351,
+      "types": {
+        "NoneType": 5351,
+        "str": 151624
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.HomeLocationId",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "int": 156975
+      },
+      "zero": 153311,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 198,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 176,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.Id",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "int": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 163393,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.IsEmancipated",
+      "present": 156975,
+      "null": 156975,
+      "types": {
+        "NoneType": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.IsMinor",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "bool": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 2,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.JobID",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "list": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 670557,
+      "empty_arrays": 3134,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.JobID[]",
+      "present": 670557,
+      "null": 0,
+      "types": {
+        "int": 670557
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 63,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 49,
+      "parent_objects": 670557,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.LocationEmployeeId",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "str": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.LocationId",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "int": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 198,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 183,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.Name",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "str": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.PayrollEmployeeId",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "str": 156975
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "employees.PrimaryJobID",
+      "present": 156975,
+      "null": 0,
+      "types": {
+        "int": 156975
+      },
+      "zero": 1765,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 60,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 37,
+      "parent_objects": 156975,
+      "missing": 0,
+      "disposition": "EXCLUDED_PERSONAL_OR_UNVERSIONED",
+      "reason": "Personal identity, demographics or unversioned employment snapshot excluded. IDs only support lineage or non-identifying counts."
+    },
+    {
+      "field": "items.ExternalId",
+      "present": 16697,
+      "null": 16697,
+      "types": {
+        "NoneType": 16697
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 0,
+      "parent_objects": 16697,
+      "missing": 0,
+      "disposition": "EXCLUDED_CONSTANT_OR_NULL",
+      "reason": "No variation in the source census; no predictive selection value in this population."
+    },
+    {
+      "field": "items.Id",
+      "present": 16697,
+      "null": 0,
+      "types": {
+        "int": 16697
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 16697,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 16697,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "items.Name",
+      "present": 16697,
+      "null": 0,
+      "types": {
+        "str": 16697
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 16697,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "items.Plu",
+      "present": 16697,
+      "null": 0,
+      "types": {
+        "int": 16697
+      },
+      "zero": 630,
+      "negative": 0,
+      "numeric_min": 0,
+      "numeric_max": 39145206,
+      "distinct_capped": true,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 1001,
+      "parent_objects": 16697,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "items.SalesCategoryId",
+      "present": 16697,
+      "null": 0,
+      "types": {
+        "int": 16697
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 209,
+      "numeric_max": 305,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 93,
+      "parent_objects": 16697,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "locations.ClosedDate",
+      "present": 185,
+      "null": 127,
+      "types": {
+        "NoneType": 127,
+        "str": 58
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 34,
+      "parent_objects": 185,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "locations.Id",
+      "present": 185,
+      "null": 0,
+      "types": {
+        "int": 185
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 900,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 185,
+      "parent_objects": 185,
+      "missing": 0,
+      "disposition": "JOIN_AND_CONTEXT",
+      "reason": "Reference join for location/channel context, eligible for evaluation, not guaranteed selection."
+    },
+    {
+      "field": "locations.Name",
+      "present": 185,
+      "null": 0,
+      "types": {
+        "str": 185
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 185,
+      "parent_objects": 185,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "locations.OpenDate",
+      "present": 185,
+      "null": 0,
+      "types": {
+        "str": 185
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 157,
+      "parent_objects": 185,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "locations.TimeZoneName",
+      "present": 185,
+      "null": 0,
+      "types": {
+        "str": 185
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 3,
+      "parent_objects": 185,
+      "missing": 0,
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Reference catalog without reliable temporal history. Names and fields require source-semantic validation; observed ticket category context is used instead."
+    },
+    {
+      "field": "revenue_centers.Id",
+      "present": 23,
+      "null": 0,
+      "types": {
+        "int": 23
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": 1,
+      "numeric_max": 27,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 23,
+      "parent_objects": 23,
+      "missing": 0,
+      "disposition": "JOIN_AND_CONTEXT",
+      "reason": "Reference join for location/channel context, eligible for evaluation, not guaranteed selection."
+    },
+    {
+      "field": "revenue_centers.Name",
+      "present": 23,
+      "null": 0,
+      "types": {
+        "str": 23
+      },
+      "zero": 0,
+      "negative": 0,
+      "numeric_min": null,
+      "numeric_max": null,
+      "distinct_capped": false,
+      "array_elements": 0,
+      "empty_arrays": 0,
+      "distinct_up_to_1001": 23,
+      "parent_objects": 23,
+      "missing": 0,
+      "disposition": "JOIN_AND_CONTEXT",
+      "reason": "Reference join for location/channel context, eligible for evaluation, not guaranteed selection."
+    }
+  ],
+  "derived_features": [
+    {
+      "name": "log_gross",
+      "kind": "numeric",
+      "definition": "log1p of summed item GrossPrice; not net sales",
+      "quality": {
+        "null": 0,
+        "distinct": 9300
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "log_lines",
+      "kind": "numeric",
+      "definition": "log1p of the number of ItemsSold records",
+      "quality": {
+        "null": 0,
+        "distinct": 126
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "TrafficCount",
+      "kind": "numeric",
+      "definition": "Recorded TrafficCount; not reinterpreted as a verified guest count",
+      "quality": {
+        "null": 0,
+        "distinct": 101
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "category_count",
+      "kind": "numeric",
+      "definition": "Number of distinct ItemMajorCatName values",
+      "quality": {
+        "null": 0,
+        "distinct": 6
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "dominant_category_share",
+      "kind": "numeric",
+      "definition": "Gross amount in the largest category divided by ticket gross",
+      "quality": {
+        "null": 0,
+        "distinct": 32977
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "gross_per_line",
+      "kind": "numeric",
+      "definition": "Gross amount divided by number of item lines",
+      "quality": {
+        "null": 0,
+        "distinct": 34105
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "unit_count",
+      "kind": "numeric",
+      "definition": "Complete sum of nonnegative item Quantity; null if missing or negative",
+      "quality": {
+        "null": 0,
+        "distinct": 137
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "gross_per_unit",
+      "kind": "numeric",
+      "definition": "Gross amount divided by positive sold units; null for invalid denominator",
+      "quality": {
+        "null": 23,
+        "distinct": 34013
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "quantity_missing",
+      "kind": "numeric",
+      "definition": "Number of item lines with uninterpretable Quantity",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "category_concentration",
+      "kind": "numeric",
+      "definition": "Sum of squared category shares of gross amount",
+      "quality": {
+        "null": 0,
+        "distinct": 37430
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "subcategory_count",
+      "kind": "numeric",
+      "definition": "Number of distinct ItemSubCatName values",
+      "quality": {
+        "null": 0,
+        "distinct": 22
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "unique_items",
+      "kind": "numeric",
+      "definition": "Number of distinct ItemId values; specific identities are not predictors",
+      "quality": {
+        "null": 0,
+        "distinct": 56
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "modifier_share",
+      "kind": "numeric",
+      "definition": "Share of lines with ParentSequence other than null/0; exploratory interpretation",
+      "quality": {
+        "null": 0,
+        "distinct": 738
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "seat_count",
+      "kind": "numeric",
+      "definition": "Number of distinct recorded Seat values; not a verified guest count",
+      "quality": {
+        "null": 0,
+        "distinct": 17
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "order_span_minutes",
+      "kind": "numeric",
+      "definition": "Minutes between first and last OrderTime, valid within [0,1440]",
+      "quality": {
+        "null": 0,
+        "distinct": 407
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "duration_minutes",
+      "kind": "numeric",
+      "definition": "CloseTime minus OpenTime in minutes, valid within [0,1440]",
+      "quality": {
+        "null": 0,
+        "distinct": 520
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "duration_invalid",
+      "kind": "numeric",
+      "definition": "Opening/closing time missing, incompatible, or outside the valid duration range",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "weekend",
+      "kind": "numeric",
+      "definition": "BusinessDate is Saturday or Sunday",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "hour_sin",
+      "kind": "numeric",
+      "definition": "sin(2*pi*(hour+minute/60)/24)",
+      "quality": {
+        "null": 0,
+        "distinct": 930
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "hour_cos",
+      "kind": "numeric",
+      "definition": "cos(2*pi*(hour+minute/60)/24)",
+      "quality": {
+        "null": 0,
+        "distinct": 872
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "table_present",
+      "kind": "numeric",
+      "definition": "TableName is nonempty; the specific table name/number is not used",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "loyalty_present",
+      "kind": "numeric",
+      "definition": "LoyaltyId is not null, empty or zero; no customer identity is used",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_count",
+      "kind": "numeric",
+      "definition": "Number of Payments records; not necessarily number of payers",
+      "quality": {
+        "null": 0,
+        "distinct": 9
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_mixed",
+      "kind": "numeric",
+      "definition": "More than one payment family is present",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "card_share",
+      "kind": "numeric",
+      "definition": "Card payment amount divided by complete nonnegative total payment amount with positive denominator",
+      "quality": {
+        "null": 0,
+        "distinct": 1981
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "cash_share",
+      "kind": "numeric",
+      "definition": "Cash payment amount divided by valid total; CASH takes precedence for overlapping flags",
+      "quality": {
+        "null": 0,
+        "distinct": 1266
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "other_share",
+      "kind": "numeric",
+      "definition": "Non-cash/non-card payment amount divided by valid total",
+      "quality": {
+        "null": 0,
+        "distinct": 2181
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "gift_payment_present",
+      "kind": "numeric",
+      "definition": "At least one IsGiftCard or IsGiftCert flag is true",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "nonpos_payment_present",
+      "kind": "numeric",
+      "definition": "At least one IsNonPOS flag is true",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "cashdebit_present",
+      "kind": "numeric",
+      "definition": "At least one IsCashDebit flag is true",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "pettycash_present",
+      "kind": "numeric",
+      "definition": "At least one IsPettyCash flag is true",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_amount_missing",
+      "kind": "numeric",
+      "definition": "Number of uninterpretable payment Amount values",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "tip_observed",
+      "kind": "numeric",
+      "definition": "Payments exist, Gratuity is complete and all recorded values are nonpositive",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "tip_zero",
+      "kind": "numeric",
+      "definition": "Interpretable recorded tip equals zero; null if uninterpretable, not proof of no cash tip",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "log_tip",
+      "kind": "numeric",
+      "definition": "log1p(-sum of Gratuity) only when tip_observed is true",
+      "quality": {
+        "null": 0,
+        "distinct": 2306
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "tip_gross_ratio",
+      "kind": "numeric",
+      "definition": "-sum of Gratuity divided by gross, only when tip_observed is true",
+      "quality": {
+        "null": 0,
+        "distinct": 23818
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_present",
+      "kind": "numeric",
+      "definition": "At least one Voids record exists",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_count",
+      "kind": "numeric",
+      "definition": "Number of Voids records",
+      "quality": {
+        "null": 0,
+        "distinct": 27
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_amount",
+      "kind": "numeric",
+      "definition": "Complete sum of Voids Amount; null if any value is missing",
+      "quality": {
+        "null": 0,
+        "distinct": 323
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_gross_ratio",
+      "kind": "numeric",
+      "definition": "Voided amount divided by gross; may exceed one and is not a share of all attempted sales",
+      "quality": {
+        "null": 0,
+        "distinct": 1964
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_units",
+      "kind": "numeric",
+      "definition": "Complete sum of Voids Quantity; null if any value is missing",
+      "quality": {
+        "null": 0,
+        "distinct": 27
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_unit_ratio",
+      "kind": "numeric",
+      "definition": "Voided units divided by positive sold units; not a share of all attempted units",
+      "quality": {
+        "null": 23,
+        "distinct": 260
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_amount_missing",
+      "kind": "numeric",
+      "definition": "Number of uninterpretable Voids Amount values",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "void_reason_count",
+      "kind": "numeric",
+      "definition": "Number of distinct VoidCategoryName values; UNKNOWN for missing reasons",
+      "quality": {
+        "null": 0,
+        "distinct": 4
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "item_channel_count",
+      "kind": "numeric",
+      "definition": "Number of distinct RevenueCenterId values in item lines",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "item_pos_source_count",
+      "kind": "numeric",
+      "definition": "Number of distinct PosSourceId values in item lines",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_pos_source_count",
+      "kind": "numeric",
+      "definition": "Number of distinct PosSourceId values in payments",
+      "quality": {
+        "null": 0,
+        "distinct": 2
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "item_employee_count",
+      "kind": "numeric",
+      "definition": "Number of distinct EmployeeId values in items; no specific identity",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_employee_count",
+      "kind": "numeric",
+      "definition": "Number of distinct EmployeeId values in payments; no specific identity",
+      "quality": {
+        "null": 0,
+        "distinct": 1
+      },
+      "eligible_for_search": false,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "LocationId",
+      "kind": "categorical",
+      "definition": "Location identifier treated as a contextual category",
+      "quality": {
+        "null": 0,
+        "distinct": 127
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "channel_name",
+      "kind": "categorical",
+      "definition": "Channel name joined through RevenueCenterId",
+      "quality": {
+        "null": 0,
+        "distinct": 15
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "open_hour",
+      "kind": "categorical",
+      "definition": "Recorded local opening hour, categorical 0\u201323",
+      "quality": {
+        "null": 0,
+        "distinct": 21
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "day_of_week",
+      "kind": "categorical",
+      "definition": "BusinessDate weekday, Sunday=1 and Saturday=7",
+      "quality": {
+        "null": 0,
+        "distinct": 7
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "payment_bits",
+      "kind": "categorical",
+      "definition": "Presence of cash, card and other payment families regardless of amount",
+      "quality": {
+        "null": 0,
+        "distinct": 7
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "dominant_category",
+      "kind": "categorical",
+      "definition": "ItemMajorCatName with the largest summed GrossPrice",
+      "quality": {
+        "null": 0,
+        "distinct": 7
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "dominant_subcategory",
+      "kind": "categorical",
+      "definition": "ItemSubCatName with largest summed GrossPrice; deterministic lexicographic tie break",
+      "quality": {
+        "null": 0,
+        "distinct": 52
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    },
+    {
+      "name": "dominant_void_reason",
+      "kind": "categorical",
+      "definition": "Most frequent VoidCategoryName; NONE when there are no voids",
+      "quality": {
+        "null": 0,
+        "distinct": 11
+      },
+      "eligible_for_search": true,
+      "timing": "completed ticket",
+      "notes": "Missing denominators remain null. No information from other tickets or future dates."
+    }
+  ],
+  "coverage": {
+    "files": 119,
+    "raw_fields": 96,
+    "candidate_features": 57,
+    "source_records": {
+      "employees": 156975,
+      "items": 16697,
+      "locations": 185,
+      "revenue_centers": 23,
+      "checks": 2142846,
+      "checks.Tax[]": 2569636,
+      "checks.Payments[]": 2232092,
+      "checks.ItemsSold[]": 28558925,
+      "checks.Voids[]": 178303,
+      "checks.ItemsSold[].Discounts[]": 275991,
+      "checks.Discounts[]": 240699
+    }
+  },
+  "limitations": [
+    "Remote inventory includes original, derived and test tables; these are not independent populations.",
+    "57 candidates is a documented finite feature universe, not every mathematically possible transformation.",
+    "Reference metadata without time-validity and personal employee fields excluded, not silently ignored.",
+    "5% historical model sample; full source audit is separate."
+  ]
+}

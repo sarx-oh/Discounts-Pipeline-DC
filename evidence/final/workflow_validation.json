@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "qa_table": "workspace.applebees_review_app.real_workflow_qa_20261206",
+  "production_workflow_untouched": true,
+  "state_cycle": [
+    {
+      "action": "FOLLOW_UP",
+      "status": "FOLLOW_UP",
+      "idempotent": true
+    },
+    {
+      "action": "RESUME",
+      "status": "PENDING",
+      "idempotent": true
+    },
+    {
+      "action": "CLOSE",
+      "status": "CLOSED",
+      "idempotent": true
+    },
+    {
+      "action": "REOPEN",
+      "status": "PENDING",
+      "idempotent": true
+    }
+  ],
+  "concurrency": [
+    {
+      "ok": false,
+      "error_type": "Unavailable",
+      "message": "Databricks SQL request failed: ServiceError(error_code=<ServiceErrorCode.BAD_REQUEST: 'BAD_REQUEST'>, message='[DELTA_CONCURRENT_APPEND.ROW_LEVEL_CHANGES] Transaction conflict detected. A concurrent UPDATE added data to table workspace.applebees_review_app.real_workflow_qa_20261206 committed at vers"
+    },
+    {
+      "ok": true,
+      "event": "2a1f48f1-04b6-48b4-ae32-f56960879014"
+    }
+  ],
+  "persisted_history_events": 5,
+  "independent_ticket_versions": true,
+  "detail_history_and_receipt": true,
+  "status_filter": true
+}

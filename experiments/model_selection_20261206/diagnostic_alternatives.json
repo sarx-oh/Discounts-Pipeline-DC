@@ -1,0 +1,37 @@
+{
+  "scope": "Secondary descriptive checks; fixed parameters, no claim of exhaustive tuning. Feature set inherited from development HGB search. Final period previously explored.",
+  "results": [
+    {
+      "family": "quantile",
+      "quantile": 0.9,
+      "n": 2240,
+      "pinball_loss": 0.03450603278914276,
+      "upper_bound_coverage": 0.8674107142857143,
+      "flagged": 297
+    },
+    {
+      "family": "quantile",
+      "quantile": 0.95,
+      "n": 2240,
+      "pinball_loss": 0.023145714749584618,
+      "upper_bound_coverage": 0.9232142857142858,
+      "flagged": 172
+    },
+    {
+      "family": "quantile",
+      "quantile": 0.99,
+      "n": 2240,
+      "pinball_loss": 0.008264066696878469,
+      "upper_bound_coverage": 0.9674107142857142,
+      "flagged": 73
+    },
+    {
+      "family": "isolation_forest",
+      "n": 21796,
+      "cutoff_calibration_p95": 0.5077284687203089,
+      "flagged": 1100,
+      "flagged_with_discount": 240,
+      "objective": "Unusual ticket context, not excessive discount. No precision/recall without labels."
+    }
+  ]
+}
