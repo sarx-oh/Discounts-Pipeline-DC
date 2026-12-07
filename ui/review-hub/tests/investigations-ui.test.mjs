@@ -1,0 +1,48 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {JSDOM} from 'jsdom';
+import * as domain from '../dist/domain.mjs';
+
+const html=await readFile(new URL('../dist/index.html',import.meta.url),'utf8');
+const code=(await readFile(new URL('../dist/app.mjs',import.meta.url),'utf8')).replace(/^import .*?;\n/,'');
+const wait=async fn=>{for(let i=0;i<100;i++){if(fn())return;await new Promise(r=>setTimeout(r,10));}assert.ok(fn(),'UI state did not settle');};
+
+test('Overview findings lead to groups, exact group filters, ticket history, and return navigation',async()=>{
+ const dom=new JSDOM(html,{url:'https://example.test/#overview',runScripts:'outside-only'}),w=dom.window;
+ Object.assign(w,domain);w.HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','');};w.HTMLDialogElement.prototype.close=function(){this.removeAttribute('open');};
+ const ticket={...domain.demoData().tickets.find(t=>t.flagged),id:'42',key:'key42',caseId:'case42',location:'82',date:'2026-05-04',current:true,receipt:true};
+ const group={location:'82',classification:'STATISTICAL_ONLY',week:null,weeks:2,first_date:'2026-05-04',last_date:'2026-05-10',population:1000,flagged:10,rate:.01,estimated:10,excess:200,unestimated:0,pending:10,closed:0,follow_up:0,open:10};
+ const loc={location:'82',total:1000,flagged:10,rate:.01,peerTotal:10000,peerFlagged:20,peerRate:.002,ratio:5,elevated:true,excess:200,share:1,weeks:2};
+ const sample={mode:'databricks',serverPaged:true,currency:null,label:'Test fixture',summary:{total:11000,flagged:30,scorable:30,excess:200,rate:30/11000,pending:30,daily:[{key:'2026-05-04',total:11000,flagged:30,rate:30/11000,excess:200}],locations:[{key:'82',...loc}]},investigations:{groups:[group],locations:[loc],totalGroups:1},options:{days:['2026-05-04','2026-05-10'],locations:['82']},tickets:[ticket],page:{index:0,size:25,total:10},workflow:[],reviews:[],archived:[],writable:true,workflowAvailable:true,session:{name:'QA'},csrf:'test'};
+ const calls=[];w.fetch=async url=>{calls.push(String(url));let body=structuredClone(sample);if(String(url).startsWith('/api/case'))body={receipt:{Id:42},workflow:[{id:'historic',key:'key42',caseId:'old-case',at:'2026-05-01T12:00:00Z',action:'NOTE',status:'PENDING',reviewer:'QA',note:'Preserved historical note',owner:'QA'}]};return {ok:true,status:200,headers:{get:()=> 'application/json'},json:async()=>body};};
+ w.eval(code);await wait(()=>w.document.querySelector('[data-investigate-location]'));
+ assert.match(w.document.querySelector('.findings').textContent,/33.33%/);
+ assert.equal(w.document.querySelector('.concentration-takeaway'),null);
+ assert.equal(w.document.querySelector('.table-section'),null);
+ assert.equal(w.document.querySelector('aside.insight'),null);
+ assert.equal(w.document.querySelectorAll('.kpi').length,1);
+ assert.match(w.document.querySelector('.hero').textContent,/30.*detected tickets/);
+ w.document.querySelector('[data-chart="rate"]').click();
+ await wait(()=>w.document.querySelector('[data-chart="rate"]').getAttribute('aria-pressed')==='true');
+ assert.equal(w.document.querySelector('[data-chart="rate"]').getAttribute('aria-pressed'),'true');
+ assert.match(w.document.querySelector('.chart').getAttribute('aria-label'),/Detected tickets by day/);
+ assert.ok(w.document.querySelector('.chart-hit'));
+ assert.doesNotMatch(w.document.querySelector('.findings').textContent,/signal rate|5.0×/);
+ w.document.querySelector('[data-investigate-location]').click();await wait(()=>w.document.querySelector('[data-group]'));
+ assert.match(w.document.querySelector('.investigation-card').textContent,/2 weeks/);
+ assert.equal(w.document.querySelector('.group-open'),null);
+ assert.equal(w.document.querySelector('#search'),null);
+ const signal=w.document.querySelector('#group-signal');signal.value='OVERLAP';signal.dispatchEvent(new w.Event('change'));await wait(()=>w.document.querySelector('.empty'));
+ assert.equal(w.document.querySelector('[data-group]'),null);
+ w.document.querySelector('#group-signal').value='all';w.document.querySelector('#group-signal').dispatchEvent(new w.Event('change'));await wait(()=>w.document.querySelector('[data-group]'));
+ w.document.querySelector('[data-group]').click();await wait(()=>w.document.querySelector('[data-case]'));
+ assert.ok(calls.some(u=>new URL(u,'https://example.test').searchParams.get('classification')==='STATISTICAL_ONLY'));
+ w.document.querySelector('[data-case]').click();await wait(()=>w.document.querySelector('#case-dialog').hasAttribute('open'));
+ assert.match(w.document.querySelector('.case-timeline').textContent,/Preserved historical note/);
+ w.document.querySelector('#case-dialog .close').click();w.document.querySelector('[data-view="groups"]').click();await wait(()=>w.document.querySelector('[data-group]'));
+ w.document.querySelector('[data-view="tickets"]').click();await wait(()=>w.document.querySelector('[data-case]'));
+ assert.ok(w.document.querySelector('#search'));assert.equal(w.document.querySelector('#group-signal'),null);assert.equal(w.document.querySelector('#back-groups'),null);assert.equal(w.document.querySelector('[data-view="tickets"]').getAttribute('aria-pressed'),'true');
+ assert.equal(new URL(calls.at(-1),'https://example.test').searchParams.get('classification'),'');
+ dom.window.close();
+});

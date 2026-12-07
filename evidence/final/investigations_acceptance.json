@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "publication": "4a2b7791-459a-4206-95cf-10cde1bb915a",
+  "groups": 354,
+  "tickets": 2142846,
+  "flagged": 10603,
+  "period_filter_reconciled": true,
+  "production_actions_written": false,
+  "drilldown": {
+    "expected": 219,
+    "actual": 219
+  },
+  "scope": "Recorded historical SQL and authenticated HTTPS acceptance. Not rerun by the source packaging process; no visual or load-test claim."
+}

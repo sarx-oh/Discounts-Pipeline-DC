@@ -5,5 +5,8 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "start": "python3 ../../tools/serve_review_hub.py --port 4174"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
   }
 }
